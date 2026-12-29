@@ -157,6 +157,4 @@ Exact type and start/end offsets. Serial TestClient round trips include ASGI, va
 | EU-GDPR | 75 | 2.157 | 3.843 |
 | All | 450 | 2.211 | 4.295 |
 
-### Resume bullet
-
-- Built a FastAPI privacy gateway for 3 regional policies and measured 100.00% micro recall, 97.40% precision and 98.68% F1 across 450 synthetic messages, with 4.295 ms p95 local latency using regex detection and a mock upstream.
+##Thank you
