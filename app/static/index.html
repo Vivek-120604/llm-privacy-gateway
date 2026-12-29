@@ -1,61 +1,218 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>LLM Privacy Gateway · Interactive demo</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Fail-closed, multi-region LLM privacy gateway (US-HIPAA · UK/EU-GDPR · IN-DPDP)">
+<title>ShieldProxy — Zero-PII LLM Privacy Gateway</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f4f6f4;color:#132e2c;font:16px/1.5 system-ui,sans-serif}main{max-width:930px;margin:auto;padding:36px 24px}
-header,footer,.status{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-header{border-bottom:1px solid #cbd7d2;padding-bottom:20px}strong{display:flex;align-items:center;gap:10px;letter-spacing:-.4px}
-small,footer,.status{font:12px/1.5 ui-monospace,monospace;color:#48645f}small{color:#11634d;background:#ddf3e8;border-radius:24px;padding:6px 12px}
-h1{font-size:clamp(34px,5vw,52px);letter-spacing:-.055em;line-height:1.08;margin:42px 0 13px;max-width:700px}p{margin:0 0 28px;color:#4c635e}
-nav{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 20px}button{cursor:pointer;padding:12px 16px;background:white;border-radius:9px;border:1px solid #c6d4cf;font:600 14px system-ui;color:inherit}button:hover{border-color:#096b51}button[aria-pressed=true]{background:#104b40;color:white;border-color:#104b40}
-section{border:1px solid #cad7d2;border-radius:16px;background:white;overflow:hidden}
-article{padding:22px 25px}article:nth-child(2){background:#123732;color:#effff8}h2{font:600 12px ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase;margin:0 0 12px;color:#59726c}article:nth-child(2) h2{color:#9dd8c5}code{font:16px/1.7 ui-monospace,monospace;overflow-wrap:anywhere}mark{background:#b5f7cd;color:#123732;border-radius:4px;padding:2px 3px}
-.status{margin-top:14px}footer{margin-top:35px;border-top:1px solid #cbd7d2;padding-top:16px}
-@media(max-width:570px){main{padding:20px 15px}button{flex:auto}article{padding:18px}code{font-size:14px}}
+:root{--ink:#132339;--muted:#506178;--line:#d7e0eb;--blue:#184acb;--mint:#08765e;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font:14px/1.5 system-ui,sans-serif}button,input,select,textarea{font:inherit;color:inherit}button,a{cursor:pointer}button{border:0;background:none}button:disabled{opacity:.55;cursor:wait}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}h1,h2,h3,p,pre{margin:0}button:focus-visible,a:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #80adff;outline-offset:2px}
+.wrap{width:min(1210px,94%);margin:auto}.row,header .wrap,nav,.chips,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{background:#0e1b31;color:white}header .wrap{min-height:70px;padding:14px 0}.logo{font-weight:720;font-size:20px;letter-spacing:-.7px}.sub,header a{font-size:13px;color:#d9e4f6}header a{padding:4px 7px}#health{margin-left:auto;color:#7ee9c5;font-size:12px;font-weight:600}
+main{padding:29px 0 40px}h1{font-size:clamp(23px,3vw,30px);font-weight:700;letter-spacing:-1px}p,.hint{color:var(--muted)}p{margin:4px 0 17px}nav{border-bottom:1px solid #ccd7e3;gap:24px;margin:16px 0 20px;flex-wrap:nowrap;overflow:auto}
+nav button{flex:none;padding:10px 2px 13px;color:var(--muted);font-weight:600;border-bottom:3px solid transparent}nav button[aria-selected=true]{color:var(--blue);border-color:var(--blue)}
+.card,.flow article,.metrics{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:0 2px 4px #14284305}
+.card{padding:21px}.chips{gap:8px;margin-bottom:17px}.chips span,.eyebrow,dt{font:600 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.07em}.chips span{margin-right:4px}
+.chips button,.secondary{background:#f8fafc;border:1px solid var(--line);padding:6px 11px;border-radius:7px;font-size:13px;font-weight:550}
+.chips button:hover,.secondary:hover,.chips button[aria-pressed=true]{background:#edf3ff;color:#1747b5;border-color:#aac1ff}
+.fields,.flow,.metrics{display:grid;gap:14px}.fields{grid-template-columns:1fr 1fr 1.2fr 1.5fr;margin-bottom:15px}
+label{display:block;font-size:13px;font-weight:600}input,select,textarea{display:block;background:#fbfcfe;border:1px solid #cbd6e3;border-radius:8px;padding:9px 11px;margin-top:6px;width:100%;font-size:14px;font-weight:400;min-height:42px}textarea{resize:vertical;line-height:1.6}
+.actions{margin-top:14px;justify-content:space-between}.hint{font-size:12px;font-weight:400}.primary{background:var(--blue);color:white;border-radius:8px;padding:11px 18px;font-weight:620;box-shadow:0 2px 4px #1338771c}.primary:hover{background:#123ba0}
+.flow{grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0}.flow article{padding:18px;min-height:180px;display:flex;flex-direction:column;gap:16px}.flow article:nth-child(2){background:#102038;color:#dce8fd;border-color:#172e51}.flow h3{font-size:14px;font-weight:650;display:flex;gap:9px;align-items:center}.num{font:600 12px var(--mono);color:#476ba5}.flow article:nth-child(2) .num{color:#84b8ff}
+pre,code{font:13px/1.8 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}pre{max-height:260px;overflow:auto;min-width:0}mark{color:#a7f3df;background:#15494e;border:1px solid #28716f;border-radius:5px;padding:2px 4px}
+.badge{margin-top:auto;font-size:11px;color:#aebfd6;align-self:flex-start}.ok{color:#76ebc5}.metrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:14px 0}.metrics div{border-right:1px solid var(--line);padding:3px 20px}.metrics div:last-child{border:0}dd{font-size:19px;font-weight:650;margin:4px 0 0;letter-spacing:-.4px}#status{color:var(--mint)}#error{color:#a32934;font-weight:550;margin-top:10px}
+h2{font-size:19px;font-weight:650;letter-spacing:-.4px}.scroll{overflow:auto;max-height:390px}table{width:100%;border-collapse:collapse;font:12px var(--mono);white-space:nowrap}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}th{background:#f4f7fb;position:sticky;top:0}.danger{color:#a12132;background:#fff6f6;border:1px solid #efbbc2;border-radius:8px;padding:10px 15px;font-weight:600}footer{margin-top:20px;font:12px/1.6 var(--mono);color:var(--muted)}[hidden]{display:none!important}
+@media(max-width:850px){.sub{display:none}.fields,.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics div{padding:9px 14px}.flow{grid-template-columns:1fr}.flow article{min-height:128px}.actions .primary{width:100%}#health{order:3;width:100%}.logo{margin-right:auto}nav{gap:16px}}
+@media(max-width:520px){.wrap{width:92%}.fields{grid-template-columns:1fr}.card{padding:15px}.chips span{width:100%}.chips button{font-size:12px;padding:6px}header .wrap{gap:8px}main{padding-top:18px}nav button{font-size:12px}nav{gap:11px;flex-wrap:wrap}.metrics dd{font-size:16px}}
 </style>
 </head>
-<body><main>
-<header><strong><svg width="28" height="30" viewBox="0 0 28 30" aria-hidden="true"><path fill="#11624e" d="M14 0 27 5v9q0 9-13 16Q1 23 1 14V5Z"/><path stroke="white" stroke-width="2.5" fill="none" d="m8 14 4 4 8-9"/></svg>LLM Privacy Gateway</strong><small>Mock provider · Synthetic data</small></header>
-<h1>See what the model receives.</h1>
-<p>Choose a prompt to run it through a regional policy. The gateway restores the masked details when the mock model replies.</p>
-<nav aria-label="Sample prompts">
-<button data-policy="IN-DPDP">IN-DPDP Hinglish</button>
-<button data-policy="EU-GDPR">EU-GDPR IBAN</button>
-<button data-policy="US-HIPAA">US-HIPAA Medical</button>
+<body>
+<header><div class="wrap">
+<svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true"><path fill="#61e3c3" d="M15 1 28 6v10q0 10-13 17Q2 26 2 16V6Z"/><path d="m9 16 4 4 8-9" stroke="#0e1b31" stroke-width="3" fill="none"/></svg>
+<span class="logo">ShieldProxy</span><span class="sub">· &nbsp; Zero-PII Reverse Proxy</span>
+<span id="health">● Checking gateway…</span><a href="/docs" target="_blank" rel="noopener">/docs ↗</a>
+<a href="https://github.com/Vivek-120604/llm-privacy-gateway" target="_blank" rel="noopener">GitHub ↗</a>
+</div></header>
+<main class="wrap">
+<h1>Security Operations Console</h1>
+<p>Fail-closed, multi-region LLM privacy gateway (US-HIPAA · UK/EU-GDPR · IN-DPDP)</p>
+<nav role="tablist" aria-label="Console">
+<button role="tab" aria-selected="true" aria-controls="play">Proxy Playground</button>
+<button role="tab" aria-selected="false" aria-controls="tools">Agent Tool Resolver</button>
+<button role="tab" aria-selected="false" aria-controls="audit">Audit &amp; Erasure</button>
 </nav>
-<section aria-label="Gateway round trip">
-<article><h2>01 &nbsp; Original prompt</h2><code id="original">Loading…</code></article>
-<article><h2>02 &nbsp; Sent to mock model</h2><code id="masked"></code></article>
-<article><h2>03 &nbsp; Restored response</h2><code id="restored"></code></article>
+<section role="tabpanel" id="play">
+<form class="card" id="gateway" autocomplete="off">
+<div class="chips"><span>Quick fill</span>
+<button type="button" data-policy="IN-DPDP">IN-DPDP Hinglish</button>
+<button type="button" data-policy="EU-GDPR">EU-GDPR IBAN</button>
+<button type="button" data-policy="US-HIPAA">US-HIPAA Medical</button>
+</div>
+<div class="fields">
+<label>Policy<select id="policy"><option>IN-DPDP</option><option>EU-GDPR</option><option>US-HIPAA</option></select></label>
+<label>Provider<select id="provider"><option value="mock">Mock</option><option value="gemini">Gemini</option><option value="groq">Groq</option></select></label>
+<label>User ID<input id="user" maxlength="80" pattern="[A-Za-z0-9_\-]{1,80}" required spellcheck="false"></label>
+<label>BYOK API Key <span class="hint">· optional</span><input id="secret" type="password" maxlength="1024" autocomplete="off" placeholder="Select a live provider" disabled></label>
+</div>
+<label>Prompt<textarea id="prompt" rows="3" maxlength="16000" required spellcheck="false"></textarea></label>
+<div class="actions"><span class="hint" id="notice">Use synthetic data only. Mock echoes the masked prompt without an external call.</span>
+<button class="primary" id="run">Run Through Gateway →</button></div>
+</form>
+<div class="flow">
+<article><h3><span class="num">01 ·</span> User/HR Raw Input</h3><pre id="raw">Choose a sample or edit the prompt.</pre></article>
+<article><h3><span class="num">02 ·</span> Sent to LLM</h3><pre id="masked">Awaiting gateway run…</pre><span class="badge" id="badge"></span></article>
+<article><h3><span class="num">03 ·</span> Restored Response</h3><pre id="restored">The reply will appear here.</pre></article>
+</div>
+<dl class="metrics" aria-live="polite">
+<div><dt>Latency</dt><dd id="latency">—</dd></div><div><dt>Entities Masked</dt><dd id="count">—</dd></div>
+<div><dt>Policy</dt><dd id="region">—</dd></div><div><dt>Status</dt><dd id="status">Ready</dd></div>
+</dl>
 </section>
-<div class="status" role="status" id="status"></div>
-<footer>Sample prompts only · No external model calls</footer>
+<section role="tabpanel" id="tools" hidden>
+<div class="card"><div class="eyebrow">POST /v1/tools/resolve</div>
+<h2 class="mt-2">Check a PAN without sharing it with the agent</h2>
+<p>This local demo uses a synthetic PAN for the current playground user. It replaces that user’s latest mapping. The tool checks format only.</p>
+<button class="primary" id="resolve">Run tool resolution →</button></div>
+<div class="flow">
+<article><h3><span class="num">01 ·</span> Agent request</h3><pre>validate_pan(&quot;&lt;PAN_1&gt;&quot;)</pre></article>
+<article><h3><span class="num">02 ·</span> Inside the trust boundary</h3><pre id="inside">Waiting for a scoped token…</pre><span class="badge">Illustration using the known sample only</span></article>
+<article><h3><span class="num">03 ·</span> Receipt for the LLM</h3><pre id="receipt">No raw value leaves the resolver.</pre></article></div>
+</section>
+<section role="tabpanel" id="audit" hidden>
+<div class="card">
+<div class="row justify-between"><h2>Metadata-only audit</h2><button id="refresh" class="secondary">Refresh ↻</button></div>
+<p>Latest 100 events on this instance. No prompts, user IDs, keys or token values.</p>
+<div class="scroll"><table><thead><tr><th>Time (UTC)</th><th>Policy</th><th>Entity</th><th>Action</th><th>Latency</th></tr></thead><tbody id="events"></tbody></table></div>
+</div>
+<div class="card mt-4"><h2>Erase gateway data</h2><p>Remove the selected user’s mappings, consent and history from the active store. Anonymous audit events remain. Public demo memory is instance-local.</p>
+<div class="row"><label>User ID<input id="subject" autocomplete="off" maxlength="80"></label>
+<button class="danger self-end" id="erase">Trigger One-Call Erasure</button></div>
+<div id="result" class="mt-3" role="status"></div></div>
+</section>
+<div role="alert" id="error"></div>
+<footer>ShieldProxy · Synthetic data only · Detection can miss personal information.</footer>
 </main>
 <script>
-const buttons=document.querySelectorAll('button'), statusLine=document.getElementById('status');
-let run=0;
-async function sample(button){
- const id=++run;
- buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
- for(const key of ['original','masked','restored'])document.getElementById(key).replaceChildren();
- statusLine.textContent='Running the gateway…';
+const $=id=>document.getElementById(id);
+const samples={
+ 'IN-DPDP':'Bhai, PAN ABCPD1234K aur UPI demo@okbank verify kar do.',
+ 'EU-GDPR':'Please confirm IBAN DE89 3704 0044 0532 0130 00 for demo@example.test.',
+ 'US-HIPAA':'Patient MRN-123456, DOB 03/22/1985. Call (202) 555-0100.'
+};
+const tabs=[...document.querySelectorAll('[role=tab]')],chips=[...document.querySelectorAll('[data-policy]')];
+$('user').value='demo-'+crypto.randomUUID().slice(0,8);
+const set=(id,value)=>{$(id).textContent=value};
+async function api(path,options={}){
+ const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),10000);
  try{
-  const response=await fetch('/demo/'+button.dataset.policy,{method:'POST'});
-  if(!response.ok)throw new Error();
+  const response=await fetch(path,{...options,cache:'no-store',redirect:'error',signal:ctrl.signal});
   const data=await response.json();
-  if(id!==run)return;
-  document.getElementById('original').textContent=data.original;
-  document.getElementById('restored').textContent=data.restored;
-  const masked=document.getElementById('masked');
-  for(const part of data.masked.split(/(<[A-Z_]+_\d+>)/g)){
-   if(part.startsWith('<')){const tag=document.createElement('mark');tag.textContent=part;masked.append(tag)}
-   else masked.append(part)
+  if(!response.ok){
+   const messages={400:'Check the user ID, prompt and provider key. Custom live prompts may require BYOK.',401:'Authorization failed. Check the selected provider and key.',404:'Mapping unavailable. Run the demo again.',422:'Check the input format.',429:'Rate limited. Wait and retry or switch to Mock.',502:'The provider did not return a usable reply.',503:'Gateway blocked the run or the provider is unavailable.'};
+   throw new Error(response.status+' · '+(messages[response.status]||'Request failed.'));
   }
-  statusLine.textContent=data.entities+' entities masked · '+data.mode+' detector · '+(data.original===data.restored?'Exact match after restoration':'Response changed');
- }catch{if(id===run)statusLine.textContent='Sample unavailable. Select a prompt to retry in mock mode.'}
+  return data;
+ }catch(err){
+  if(err.name==='AbortError')throw new Error('Request timed out after 10 seconds.');
+  if(/^\d{3} ·/.test(err.message))throw err;
+  throw new Error('Cannot reach the gateway. Please retry.');
+ }finally{clearTimeout(timer)}
 }
-buttons.forEach(button=>button.addEventListener('click',()=>sample(button)));
-sample(buttons[0]);
-</script></body></html>
+function paint(id,text){
+ const node=$(id);node.replaceChildren();
+ for(const piece of text.split(/(<[A-Z_]+_\d+>)/g)){
+  if(/^<[A-Z_]+_\d+>$/.test(piece)){const tag=document.createElement('mark');tag.textContent=piece;node.append(tag)}
+  else node.append(piece);
+ }
+}
+function clearRun(){
+ for(const id of ['raw','masked','restored','latency','count','region'])set(id,'—');
+ set('badge','');set('status','Ready');set('error','');
+}
+function fill(policy){
+ $('policy').value=policy;$('prompt').value=samples[policy];
+ chips.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.policy===policy)));
+ clearRun();set('raw',samples[policy]);set('masked','Awaiting gateway run…');
+}
+chips.forEach(b=>b.onclick=()=>fill(b.dataset.policy));
+fill('IN-DPDP');
+$('prompt').oninput=()=>{chips.forEach(b=>b.setAttribute('aria-pressed','false'));clearRun();set('raw',$('prompt').value)};
+$('policy').onchange=()=>{chips.forEach(b=>b.setAttribute('aria-pressed','false'));clearRun()};
+$('provider').onchange=()=>{
+ const mock=$('provider').value==='mock';
+ $('secret').value='';$('secret').disabled=mock;
+ $('secret').placeholder=mock?'Select a live provider':'Optional · cleared on run';
+ set('notice',mock?'Mock echoes the masked prompt. No external call.':'Synthetic data only. Masked text goes to the provider. Your key passes through this server for one request.');
+ clearRun();
+};
+function chat(user,policy,provider,text,key){
+ const headers={'Content-Type':'application/json','X-User-Id':user,'X-Region-Policy':policy,'X-Consent-Purpose':'demo','X-Upstream-Provider':provider};
+ if(key && provider!=='mock')headers['X-Upstream-Api-Key']=key;
+ return api('/v1/chat/completions',{method:'POST',headers,body:JSON.stringify({model:provider,messages:[{role:'user',content:text}]})});
+}
+let busy=false;
+async function perform(action){
+ if(busy)return;
+ busy=true;set('error','');
+ const enabled=[...document.querySelectorAll('button:enabled,input:enabled,textarea:enabled,select:enabled')];
+ enabled.forEach(b=>b.disabled=true);
+ try{await action()}catch(e){set('error',e.message)}
+ finally{enabled.forEach(b=>b.disabled=false);busy=false}
+}
+$('gateway').onsubmit=e=>{
+ e.preventDefault();
+ perform(async()=>{
+  const text=$('prompt').value,secret=$('secret').value.trim();$('secret').value='';
+  clearRun();set('raw',text);set('status','Running…');set('result','');
+  try{
+   const data=await chat($('user').value,$('policy').value,$('provider').value,text,secret);
+   const meta=data.shieldproxy;
+   paint('masked',meta.masked[0]);set('restored',data.choices[0].message.content);
+   $('badge').classList.toggle('ok',meta.verified_sample);
+   set('badge',meta.verified_sample?'✓ Zero Raw PII Sent · verified sample':'Detected spans masked · coverage unverified');
+   set('latency',meta.latency_ms+' ms');set('count',meta.entities);set('region',meta.policy);
+   set('status','200 · '+meta.provider);
+  }catch(error){set('status','Blocked');throw error}
+ });
+};
+$('resolve').onclick=()=>perform(async()=>{
+ const user=$('user').value;
+ set('inside','Checking mapping…');set('receipt','—');set('result','');
+ try{
+  const seed=await chat(user,'IN-DPDP','mock',samples['IN-DPDP']);
+  const data=await api('/v1/tools/resolve',{method:'POST',headers:{'Content-Type':'application/json','X-User-Id':user},body:JSON.stringify({tool:'validate_pan',token:'<PAN_1>',completion_id:seed.id})});
+  paint('inside','<PAN_1> → ABCPD1234K\nLocal format check completed');
+  set('receipt',JSON.stringify(data.receipt,null,2));
+ }catch(e){set('inside','Resolution blocked');throw e}
+});
+async function logs(){
+ const body=$('events');body.replaceChildren();
+ const {events}=await api('/v1/audit/logs');
+ if(!events.length){const cell=body.insertRow().insertCell();cell.colSpan=5;cell.textContent='No events on this instance yet.'}
+ for(const event of events){
+  const row=body.insertRow();
+  for(const v of [event.timestamp.slice(0,19).replace('T',' '),event.policy,event.entity_type,event.action,event.latency_ms+' ms'])row.insertCell().textContent=v??'—';
+ }
+}
+$('refresh').onclick=()=>perform(logs);
+$('erase').onclick=()=>perform(async()=>{
+ const user=$('subject').value;
+ if(!/^[A-Za-z0-9_-]{1,80}$/.test(user))throw new Error('Enter a valid opaque user ID.');
+ if(!confirm('Erase this user’s mappings, history and consent?'))return;
+ set('result','');await api('/v1/users/'+encodeURIComponent(user)+'/data',{method:'DELETE'});
+ if(user===$('user').value){clearRun();$('prompt').value='';$('secret').value='';set('inside','Mapping erased');set('receipt','—')}
+ set('result','Erasure completed on the active store.');await logs();
+});
+tabs.forEach((tab,i)=>{
+ tab.onclick=()=>{
+  tabs.forEach(b=>{b.setAttribute('aria-selected',String(b===tab));$(b.getAttribute('aria-controls')).hidden=b!==tab});
+  set('error','');$('secret').value='';
+  if(i===2){$('subject').value=$('user').value;perform(logs)}
+ };
+ tab.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();const next=tabs[(i+(e.key==='ArrowRight'?1:2))%3];next.focus();next.click()}};
+});
+api('/health').then(d=>set('health',d.status==='ok'?'● Gateway Active · Fail-Closed':'● Gateway unavailable')).catch(()=>set('health','● Health check unavailable'));
+</script>
+</body></html>

@@ -82,7 +82,7 @@ class Vault:
         with self.lock:
             return self.memory.setdefault(key, seed)["generation"]
 
-    def save(self, user, policy, purpose, mapping, generation):
+    def save(self, user, policy, purpose, mapping, generation, scope=None):
         key = self.key(user)
 
         def update(state):
@@ -95,6 +95,8 @@ class Vault:
                 "history": history[-100:],
                 "consent": purpose,
                 "mappings": mapping,
+                "scope": scope,
+                "policy": policy,
             }
 
         if self.client is None:

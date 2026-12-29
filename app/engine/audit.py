@@ -1,7 +1,7 @@
 import json
 import logging
 import threading
-from collections import Counter
+from collections import Counter, deque
 from datetime import datetime, timezone
 from time import perf_counter
 
@@ -14,6 +14,7 @@ if not logger.hasHandlers():
 class Audit:
     def __init__(self):
         self.counts = Counter()
+        self.events = deque(maxlen=100)
         self.lock = threading.Lock()
 
     def record(self, policy, kind, action, start):
@@ -26,8 +27,13 @@ class Audit:
         )
         with self.lock:
             self.counts[action] += 1
+            self.events.appendleft(event)
         logger.info(json.dumps(event))
 
     def summary(self):
         with self.lock:
             return dict(self.counts)
+
+    def recent(self):
+        with self.lock:
+            return list(self.events)

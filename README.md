@@ -1,48 +1,62 @@
-# Multi-Region LLM Privacy Gateway (`US-HIPAA` · `UK/EU-GDPR` · `IN-DPDP`)
+# ShieldProxy
 
-A FastAPI reverse proxy for OpenAI-compatible, non-streaming text chat. The gateway replaces detected personal data with reversible tokens before forwarding a prompt. It restores only tokens issued for that request.
+![Python 3.12](https://img.shields.io/badge/Python-3.12-306998) ![FastAPI](https://img.shields.io/badge/FastAPI-009688) ![Tests](https://img.shields.io/badge/tests-74%20passed-08765e) [![Benchmark](https://img.shields.io/badge/held--out-1000%20documents-184acb)](eval/REAL_BENCHMARK.md)
 
-[Run locally](#quickstart) or [deploy to Vercel](#one-click-vercel-demo) to compare the original prompt, masked provider input and restored reply.
+*Fail-closed, multi-region LLM privacy gateway (`US-HIPAA` · `UK/EU-GDPR` · `IN-DPDP`)*
 
-- **Fail-closed routing.** Detection errors, timeouts and pre-forwarding vault failures return `HTTP 503` without calling the provider.
-- **Zero-PII audit logs.** The gateway logs policy, entity type, action, latency and timestamp. Tests check for raw entity values in application and audit logs.
-- **One-call erasure.** A single DELETE removes the subject’s mappings, consent record and local history together.
+> [!TIP]
+> **60-Second HR / Recruiter Verification**
+>
+> [Vercel demo placeholder](https://shieldproxy.vercel.app) · [Existing project](https://llm-privacy-gateway.vercel.app) · [Local console](http://127.0.0.1:8000/)
+>
+> 1. **Proxy Playground** — Choose IN-DPDP Hinglish, leave Mock selected and click **Run Through Gateway**. Compare the raw input, the PAN and UPI tokens, and the restored text. Mock uses no API quota.
+> 2. **Agent Tool Resolver** — Click **Run tool resolution**. The format check uses the original PAN inside the gateway. The receipt shows only the token, tool name and result.
+> 3. **Audit & Erasure** — Look for masked, completed and resolved events. Check that no values, keys, prompts or user IDs appear. Trigger erasure for the generated demo user. Refresh to see the erased event on the same instance.
+>
+> **45-second walkthrough** — GIF/video placeholder. The ShieldProxy link is a placeholder until the domain is assigned. Use the existing project after deployment or run locally.
 
-For supported requests, use the gateway as a drop-in proxy by changing the base URL and adding the required headers. OpenAI, Claude and Gemini require an OpenAI-compatible Chat Completions endpoint or adapter. Live interoperability is unverified. The UK/EU heading refers to the shared `EU-GDPR` header value. There is no separate UK pack.
+## Why put a gateway in front of a model?
 
-## Held-out results on 1,000 documents
-
-**Micro F1 for supported entity categories** compares the hybrid gateway and default Microsoft Presidio on the same labels and documents. IndicPIIDetX supplied 500 documents. Both European and US policies used the same 500 Nemotron-PII documents.
-
-| Policy | Test source | Gateway F1 | Presidio F1 |
-|---|---|---:|---:|
-| IN-DPDP | IndicPIIDetX | **77.83%** | 48.59% |
-| EU-GDPR | Nemotron-PII | **71.37%** | 70.01% |
-| US-HIPAA | Nemotron-PII | 56.27% | **63.57%** |
-
-For each detector, sum true positives, predictions and gold counts over the policy’s supported labels. Micro F1 equals twice the true positives divided by the sum of predictions and gold counts. Matches require exact offsets and normalized labels. The European slice contains no labeled IBAN or VAT examples.
-
-The [full held-out report](eval/REAL_BENCHMARK.md) also counts unsupported categories. Its all-label gateway F1 scores are 27.79% for India, 8.01% for Europe and 15.72% for the US. The [separate synthetic evaluation](eval/RESULTS.md) uses development fixtures.
-
-## Architecture
+An HR assistant can draft a reply about an employee without sending the model every identifier in the original prompt. ShieldProxy detects structured values, substitutes request-specific tokens and restores recognized tokens when the reply comes back. A detector failure blocks forwarding with HTTP 503. A detection miss can still expose text. Use synthetic data in this demo.
 
 ~~~mermaid
 flowchart TD
-  A[Trusted application] --> B[Validate headers and chat schema]
-  B --> C[Regional YAML rules and detector]
-  C --> D[Tokenize every message]
-  D --> E[(Redis or local memory)]
-  E --> F[Regional provider or mock echo]
-  F --> G[Check erasure generation and restore]
-  G --> A
-  C -->|Failure or deadline| H[503 without forwarding]
-  D -.-> I[Metadata audit]
-  J[DELETE user data] --> E
+    A[Application or agent] --> B{Policy header}
+    B --> U[US-HIPAA]
+    B --> E[UK/EU-GDPR]
+    B --> I[IN-DPDP]
+    U --> G[ShieldProxy detection and tokenization]
+    E --> G
+    I --> G
+    G -->|Processing failure| X[503 before forwarding]
+    G --> V[(Mapping vault)]
+    G --> R{Masked chat}
+    R --> M[Mock echo]
+    R --> N[Gemini or Groq]
+    R --> C[OpenAI or Claude via compatible adapter]
+    M --> D[Restore current request tokens]
+    N --> D
+    C --> D
+    V --> D
+    V --> T[Local tool and scrubbed receipt]
+    G -.-> L[Metadata audit]
 ~~~
 
-## Quickstart
+## Verified benchmark
 
-Use Python 3.12. The default mock echoes the last message and needs no provider credentials.
+The original hybrid detector and untuned Presidio were evaluated on the same 1,000 held-out Hugging Face documents. India used 500 [IndicPIIDetX](https://huggingface.co/datasets/CobuildX-AI/IndicPIIDetX) documents. The European and US policies shared 500 [Nemotron-PII](https://huggingface.co/datasets/nvidia/Nemotron-PII) documents.
+
+| Policy | ShieldProxy F1 | Presidio F1 | Difference |
+|---|---:|---:|---:|
+| IN-DPDP | **77.83%** | 48.59% | +29.24 pp |
+| EU-GDPR | **71.37%** | 70.01% | +1.36 pp |
+| US-HIPAA | 56.27% | **63.57%** | −7.30 pp |
+
+**Scope matters.** These are micro F1 scores for supported categories. For each policy, sum exact typed matches, predictions and gold counts over its supported labels for both detectors. F1 equals twice the matches divided by predictions plus gold. The European slice had no labeled IBAN or VAT examples. On all labels, including unsupported categories, the gateway scored 27.79%, 8.01% and 15.72% respectively. The benchmark measures detection, independent of provider inference.
+
+[Full held-out report](eval/REAL_BENCHMARK.md) · [Synthetic development results](eval/RESULTS.md) · [Scoring code](eval/eval_real_datasets.py)
+
+## Run locally
 
 ~~~sh
 uv venv --python 3.12
@@ -51,112 +65,69 @@ uv pip install -r requirements.txt
 uvicorn app.main:app --no-access-log
 ~~~
 
-Open [the demo](http://127.0.0.1:8000/) or run these requests in another terminal.
+Open [the console](http://127.0.0.1:8000/) or [OpenAPI docs](http://127.0.0.1:8000/docs). Mock is the default. The HTML, Tailwind CDN stylesheet and vanilla JavaScript require no build step.
 
-~~~sh
-curl -s localhost:8000/health
-curl -s localhost:8000/v1/chat/completions \
-  -H 'Content-Type: application/json' -H 'X-Region-Policy: IN-DPDP' \
-  -H 'X-User-Id: demo' -H 'X-Consent-Purpose: support' \
-  -d '{"model":"mock","messages":[{"role":"user","content":"mail demo@example.test pls"}]}'
-curl -s localhost:8000/v1/audit/summary
-curl -s -X DELETE localhost:8000/v1/users/demo/data
+## Drop-in integration
+
+For an existing Python OpenAI client using non-streaming text Chat Completions, change the base URL, set the required headers and select a model. In this example, `messages` contains the synthetic prompt and `subject` is an opaque application ID.
+
+~~~python
+client.base_url = "http://127.0.0.1:8000/v1/"
+headers = {"X-Region-Policy": "IN-DPDP", "X-User-Id": subject, "X-Consent-Purpose": "support"}
+reply = client.chat.completions.create(model="mock", messages=messages, extra_headers=headers)
 ~~~
 
-The echo returns the original email. The upstream receives <code>&lt;EMAIL_1&gt;</code>. Tests inspect that boundary. Text messages, temperature, max_tokens and stream=false are supported. Unknown fields, tools, other models and reserved input tokens are rejected.
+Use `EU-GDPR` for the shared UK/EU policy. There is no separate UK pack. Send the provider key only via `X-Upstream-Api-Key` on HTTPS or trusted localhost. The SDK bearer token, when required, authenticates to the gateway separately. Keep completion IDs inside the application.
 
-## One-click Vercel demo
-
-1. Publish the extracted project root (the folder containing vercel.json) to a public GitHub repository. The button assumes **Vivek-120604/llm-privacy-gateway**. If you use a different owner or name, change the repository URL in the button before publishing.
-2. Select **Deploy with Vercel**, choose the account and confirm deployment. Alternatively, [import your Git repository](https://vercel.com/new) with the project root unchanged. Leave the build settings at defaults. No secrets are needed for the demo.
-3. Open the deployment root and select **IN-DPDP Hinglish**, **EU-GDPR IBAN** or **US-HIPAA Medical**. Check the three stages and the exact-match indicator. The health endpoint should show regex and mock.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2FVivek-120604%2Fllm-privacy-gateway)
-
-All routes use `app/main.py`. The demo runs fixed synthetic prompts through the detector and a mock echo. Memory and counters are ephemeral and instance-local. Keep live credentials and real personal data off the public demo.
-
-## Held-out evaluation
-
-Use a fresh Python 3.12 environment with network access. Run from the project root.
-
-~~~sh
-python3.12 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt -r requirements-eval.txt
-python -m spacy download en_core_web_sm
-python eval/eval_real_datasets.py --dataset all --limit 500
-~~~
-
-The script streams the test split in source order. Use **--dataset indic** or **--dataset nemotron** for one source. The limit applies separately to each source. These are external benchmarks with synthetic content. Preserve them as held-out data. Do not adjust recognizers, policies or thresholds based on these results.
-
-| Source | Gateway policies | Evaluation |
+| Model or X-Upstream-Provider | Route | Key fallback |
 |---|---|---|
-| [IndicPIIDetX](https://huggingface.co/datasets/CobuildX-AI/IndicPIIDetX) | IN-DPDP | data/test.jsonl, 27 source labels |
-| [Nemotron-PII](https://huggingface.co/datasets/nvidia/Nemotron-PII) | EU-GDPR and US-HIPAA | Same documents for both policies, 55+ source categories |
+| mock | Local echo | None |
+| gemini | [Gemini Developer API](https://ai.google.dev/api/generate-content), gemini-3.1-flash-lite | GEMINI_API_KEY |
+| groq | [Groq Chat Completions](https://console.groq.com/docs/api-reference), openai/gpt-oss-20b | GROQ_API_KEY |
 
-Each row goes to the gateway detector and the stock Presidio recognizer registry before the stream advances. The English spaCy model is en_core_web_sm. No custom gateway rules are registered with the baseline. With Presidio absent, the gateway falls back to regex and the report records baseline unavailability.
+BYOK takes precedence for the request. The browser clears the field on submission. The application never writes the key to the vault, audit events or browser storage. Unauthenticated Vercel deployments restrict server-funded calls to the built-in samples. Edited live prompts require BYOK there. Set provider budgets before enabling server keys. Legacy Groq sample routes cache masked responses per instance.
 
-[REAL_BENCHMARK.md](eval/REAL_BENCHMARK.md) is replaced only after a complete run. It reports observed labels, exact typed character spans, micro totals, and detector-only p50/p95 milliseconds. Equivalent label names are normalized in the evaluator. Unsupported gold labels still count as misses. The false-positive rate is the share of PII-free documents with any prediction, including look-alikes. Empty denominators display N/A. Raw examples are never exported. The synthetic evaluation below measures full mock requests, so its latency is not directly comparable.
+The provider deadline is 8 seconds, the API deadline is 9 seconds and the browser aborts after 10 seconds. A provider quota failure returns 429. Detector failures, timeouts and unavailable Gemini/Groq services return 503 without an automatic switch to Mock. The preview badge applies only to fixed samples matched against their full expected masked text.
 
-## Known Limitations & v2 Roadmap
+### Agent and erasure hooks
 
-- **Detection coverage.** A missed entity can reach the provider. A lightweight inline named entity recognition model is planned for v2 to detect person names and street addresses and improve US medical record number detection. Current MRN rules matched 4 of 50 labeled examples.
-- **Agent tool-call resolver.** Planned for v2. The current request schema rejects tools and streaming.
-- **Serverless demo.** Live Redis and real upstream keys are optional and unverified in demo mode. Vercel uses the lean regex runtime in `requirements.txt`. Full local Presidio and Hugging Face evaluation adds `requirements-eval.txt`. Live mode requires Redis and provider credentials.
+When a trusted application receives a PAN token in the latest IN-DPDP completion, it can pass that token and completion ID to the resolver. Only the scrubbed receipt belongs in the agent context. The tool validates format without contacting an external service.
 
-## Operational controls
+~~~python
+import httpx
 
-- YAML packs select custom Presidio PatternRecognizers. Regex matching on normalized punctuation supplements them. In mock mode only, a missing Presidio package selects regex at startup. Detection exceptions and timeouts block forwarding. A missed pattern can still reach the provider. Coverage is format-specific, including selected European IBAN, VAT and phone formats and IPv4. These policy names do not establish legal compliance.
-- Use opaque user IDs. Each subject has one record holding the latest reversible mapping, declared purpose and bounded history of policy labels and counts. No prompts are retained. Redis writes use WATCH/MULTI and expire after an hour of inactivity. Local memory is single-process and lasts until deletion or restart. A single DEL or locked removal purges all three fields. Pending saves and restoration check the subject generation. Later requests with a new consent assertion start fresh. Provider copies, backups and other deployments are outside this operation.
-- Audit events contain policy, entity type, action, timestamp and elapsed milliseconds. Summary counters are process-local. Disable access logs, request capture and body tracing throughout the ingress stack. A timeout stops forwarding but a detector thread may finish in the background.
-- Live mode requires GATEWAY_MODE=live, GATEWAY_MODEL, a GATEWAY_KEY of at least 32 characters, REDIS_URL using rediss:// and Presidio. Send the gateway key as a bearer token. Set IN_DPDP_URL, EU_GDPR_URL and US_HIPAA_URL to full HTTPS chat endpoints and supply the corresponding IN_DPDP_KEY, EU_GDPR_KEY and US_HIPAA_KEY. Missing routes fail without provider fallback. Use a trusted service to authenticate users, enforce region and purpose, verify consent and authorize deletion. A shared service key alone cannot enforce those decisions.
-- Regional provider selection is implemented. Physical deployment, residency, Redis encryption at rest, rate and request-size limits, provider retention and independent evaluation on representative held-out data remain deployment responsibilities. Restrict public mock usage to synthetic examples. The held-out evaluation exercised Presidio locally. It did not use live Redis or external providers.
+base = str(client.base_url).rstrip("/")
+receipt = httpx.post(f"{base}/tools/resolve", headers=headers, json={
+    "completion_id": reply.id, "tool": "validate_pan", "token": "<PAN_1>"
+}).raise_for_status().json()["receipt"]
+# On an authorized erasure request
+httpx.delete(f"{base}/users/{subject}/data", headers=headers).raise_for_status()
+~~~
 
-## Reproduce the synthetic evaluation
+Erasure removes the latest mapping, consent purpose and bounded history in one operation on the active store. A generation check blocks stale writes and restoration after deletion. Provider copies and backups are outside this operation. `GET /v1/audit/logs` shows the latest 100 metadata events. `GET /v1/audit/summary` returns action counts. Serverless memory is instance-local, so events and tool mappings can be missing across invocations.
+
+## Deployment and verification
+
+Vercel routes all paths to `app/main.py`. The five-package runtime uses regex. Keep the default gateway mode for the console, including Gemini and Groq. Use Vercel sensitive environment variables, or leave both keys unset and use BYOK. Do not commit secrets.
+
+For a separate authenticated regional deployment, `GATEWAY_MODE=live` requires Presidio, Redis over TLS, `GATEWAY_MODEL`, a gateway bearer key of at least 32 characters in `GATEWAY_KEY` and regional HTTPS endpoints. Set URL and KEY variables for each prefix, such as `IN_DPDP_URL` and `IN_DPDP_KEY`, plus `EU_GDPR` and `US_HIPAA`. This mode locks routing to the configured OpenAI-compatible endpoint. Claude requires a compatible adapter. External services and production Redis remain unverified.
 
 ~~~sh
 uv pip install -r requirements.txt -r requirements-eval.txt -r requirements-redis.txt
 ruff check .
 pytest -v
-python eval/generate_dataset.py
-python eval/benchmark.py
 ~~~
 
-With a disposable Redis service on localhost, run **python -m tests.integration** to exercise hybrid detection and erasure. CI includes this separate check. The benchmark rewrites the section below and [the detailed report](eval/RESULTS.md). Labels are inserted independently of detection. Tuning used this same synthetic corpus. Ambiguous order numbers, build versions and release dates illustrate overmasking. Scores do not predict real-world leakage.
+For a clean local evaluation environment with pip, use the following commands. Run evaluations in a disposable checkout because the scripts write reports. Never tune on either test split.
 
-## Verified synthetic evaluation
+~~~sh
+pip install -r requirements.txt -r requirements-eval.txt
+python -m spacy download en_core_web_sm
+python eval/eval_real_datasets.py --dataset all --limit 500
+~~~
 
-Python 3.12.13 · arm64 · regex detector · memory vault · mock echo.
-Exact type and start/end offsets. Serial TestClient round trips include ASGI, validation, detection, vault, audit formatting, mock and restoration. Nearest-rank latency excludes network, provider inference and log I/O. No warm-up discarded.
+## v1 Scope & v2 Roadmap
 
-| Policy | Entity | TP | FP | FN | Recall | Precision | F1 |
-|---|---|---:|---:|---:|---:|---:|---:|
-| EU-GDPR | EMAIL | 20 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| EU-GDPR | IBAN | 20 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| EU-GDPR | IP | 20 | 3 | 0 | 100.00% | 86.96% | 93.02% |
-| EU-GDPR | PHONE | 20 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| EU-GDPR | VAT | 20 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| IN-DPDP | AADHAAR | 59 | 10 | 0 | 100.00% | 85.51% | 92.19% |
-| IN-DPDP | BANK | 57 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| IN-DPDP | EMAIL | 56 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| IN-DPDP | IFSC | 56 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| IN-DPDP | PAN | 57 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| IN-DPDP | PHONE | 57 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| IN-DPDP | UPI | 58 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| US-HIPAA | DOB | 20 | 3 | 0 | 100.00% | 86.96% | 93.02% |
-| US-HIPAA | EMAIL | 20 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| US-HIPAA | MRN | 20 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| US-HIPAA | PHONE | 20 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| US-HIPAA | SSN | 20 | 0 | 0 | 100.00% | 100.00% | 100.00% |
-| All | Micro | 600 | 16 | 0 | 100.00% | 97.40% | 98.68% |
+**v1** covers selected structured identifiers, reversible masking, one allowlisted PAN format tool, provider routing, metadata-only audit and gateway erasure. The public demo has no end-user authentication. A trusted service must verify identity, purpose and erasure rights. Disable body and header capture at ingress. The policy names do not establish compliance or data residency.
 
-| Policy | Messages | p50 ms | p95 ms |
-|---|---:|---:|---:|
-| IN-DPDP | 300 | 2.203 | 4.645 |
-| US-HIPAA | 75 | 2.237 | 3.654 |
-| EU-GDPR | 75 | 2.157 | 3.843 |
-| All | 450 | 2.211 | 4.295 |
-
-### Resume bullet
-
-- Built a FastAPI privacy gateway for 3 regional policies and measured 100.00% micro recall, 97.40% precision and 98.68% F1 across 450 synthetic messages, with 4.295 ms p95 local latency using regex detection and a mock upstream.
+**v2** targets inline NER for names, addresses and medical records, shared Redis verification under concurrent load, and production controls for BAA review and SOC 2 assessment. No BAA or SOC 2 attestation is claimed.
