@@ -11,20 +11,29 @@
 *{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:var(--ink);font:14px/1.5 system-ui,sans-serif}button,input,select,textarea{font:inherit;color:inherit}button,a{cursor:pointer}button{border:0;background:none}button:disabled{opacity:.55;cursor:wait}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}h1,h2,h3,p,pre{margin:0}button:focus-visible,a:focus-visible,input:focus,textarea:focus,select:focus{outline:3px solid #80adff;outline-offset:2px}
 .wrap{width:min(1210px,94%);margin:auto}.row,header .wrap,nav,.chips,.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 header{background:#0e1b31;color:white}header .wrap{min-height:70px;padding:14px 0}.logo{font-weight:720;font-size:20px;letter-spacing:-.7px}.sub,header a{font-size:13px;color:#d9e4f6}header a{padding:4px 7px}#health{margin-left:auto;color:#7ee9c5;font-size:12px;font-weight:600}
-main{padding:29px 0 40px}h1{font-size:clamp(23px,3vw,30px);font-weight:700;letter-spacing:-1px}p,.hint{color:var(--muted)}p{margin:4px 0 17px}nav{border-bottom:1px solid #ccd7e3;gap:24px;margin:16px 0 20px;flex-wrap:nowrap;overflow:auto}
+main{max-width:72rem;margin:auto;padding:29px 16px 40px;overflow-x:hidden;overflow-wrap:anywhere}
+@media(min-width:640px){main{padding-inline:24px}}
+.card,.fields>*,.flow article,.metrics div,label,input,select,textarea,.actions>*{min-width:0;max-width:100%}
+#serverOption{display:flex;align-items:center;gap:7px;margin:0 0 14px}
+#serverKey{width:auto;min-height:0;margin:0}
+h1{font-size:clamp(23px,3vw,30px);font-weight:700;letter-spacing:-1px}p,.hint{color:var(--muted)}p{margin:4px 0 17px}nav{border-bottom:1px solid #ccd7e3;gap:24px;margin:16px 0 20px;flex-wrap:nowrap;overflow:auto}
 nav button{flex:none;padding:10px 2px 13px;color:var(--muted);font-weight:600;border-bottom:3px solid transparent}nav button[aria-selected=true]{color:var(--blue);border-color:var(--blue)}
 .card,.flow article,.metrics{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:0 2px 4px #14284305}
 .card{padding:21px}.chips{gap:8px;margin-bottom:17px}.chips span,.eyebrow,dt{font:600 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.07em}.chips span{margin-right:4px}
 .chips button,.secondary{background:#f8fafc;border:1px solid var(--line);padding:6px 11px;border-radius:7px;font-size:13px;font-weight:550}
 .chips button:hover,.secondary:hover,.chips button[aria-pressed=true]{background:#edf3ff;color:#1747b5;border-color:#aac1ff}
-.fields,.flow,.metrics{display:grid;gap:14px}.fields{grid-template-columns:1fr 1fr 1.2fr 1.5fr;margin-bottom:15px}
+.fields,.flow,.metrics{display:grid;gap:14px}.fields,.flow{grid-template-columns:minmax(0,1fr)}.fields{margin-bottom:15px}
+@media(min-width:768px){.fields,.flow{grid-template-columns:repeat(3,minmax(0,1fr))}.fields label:last-child{grid-column:1/-1}}
+@media(min-width:1024px){.fields{grid-template-columns:1fr 1.2fr 1fr 1.3fr}.fields label:last-child{grid-column:auto}}
 label{display:block;font-size:13px;font-weight:600}input,select,textarea{display:block;background:#fbfcfe;border:1px solid #cbd6e3;border-radius:8px;padding:9px 11px;margin-top:6px;width:100%;font-size:14px;font-weight:400;min-height:42px}textarea{resize:vertical;line-height:1.6}
 .actions{margin-top:14px;justify-content:space-between}.hint{font-size:12px;font-weight:400}.primary{background:var(--blue);color:white;border-radius:8px;padding:11px 18px;font-weight:620;box-shadow:0 2px 4px #1338771c}.primary:hover{background:#123ba0}
-.flow{grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0}.flow article{padding:18px;min-height:180px;display:flex;flex-direction:column;gap:16px}.flow article:nth-child(2){background:#102038;color:#dce8fd;border-color:#172e51}.flow h3{font-size:14px;font-weight:650;display:flex;gap:9px;align-items:center}.num{font:600 12px var(--mono);color:#476ba5}.flow article:nth-child(2) .num{color:#84b8ff}
+.flow{margin:18px 0}.flow article{padding:18px;min-height:180px;display:flex;flex-direction:column;gap:16px}.flow article:nth-child(2){background:#102038;color:#dce8fd;border-color:#172e51}.flow h3{font-size:14px;font-weight:650;display:flex;gap:9px;align-items:center}.num{font:600 12px var(--mono);color:#476ba5}.flow article:nth-child(2) .num{color:#84b8ff}
 pre,code{font:13px/1.8 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}pre{max-height:260px;overflow:auto;min-width:0}mark{color:#a7f3df;background:#15494e;border:1px solid #28716f;border-radius:5px;padding:2px 4px}
-.badge{margin-top:auto;font-size:11px;color:#aebfd6;align-self:flex-start}.ok{color:#76ebc5}.metrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:14px 0}.metrics div{border-right:1px solid var(--line);padding:3px 20px}.metrics div:last-child{border:0}dd{font-size:19px;font-weight:650;margin:4px 0 0;letter-spacing:-.4px}#status{color:var(--mint)}#error{color:#a32934;font-weight:550;margin-top:10px}
+.badge{margin-top:auto;font-size:11px;color:#aebfd6;align-self:flex-start}.ok{color:#76ebc5}.metrics{grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;padding:14px 0}.metrics div{border-right:1px solid var(--line);padding:3px 20px}.metrics div:last-child{border:0}dd{font-size:19px;font-weight:650;margin:4px 0 0;letter-spacing:-.4px}#status{color:var(--muted)}#status[data-state=success]{color:var(--mint)}
+#status[data-state=warning]{color:#995000}
+#status[data-state=error],#feedback,#error{color:#a32934;font-weight:550;margin-top:10px}
 h2{font-size:19px;font-weight:650;letter-spacing:-.4px}.scroll{overflow:auto;max-height:390px}table{width:100%;border-collapse:collapse;font:12px var(--mono);white-space:nowrap}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line)}th{background:#f4f7fb;position:sticky;top:0}.danger{color:#a12132;background:#fff6f6;border:1px solid #efbbc2;border-radius:8px;padding:10px 15px;font-weight:600}footer{margin-top:20px;font:12px/1.6 var(--mono);color:var(--muted)}[hidden]{display:none!important}
-@media(max-width:850px){.sub{display:none}.fields,.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics div{padding:9px 14px}.flow{grid-template-columns:1fr}.flow article{min-height:128px}.actions .primary{width:100%}#health{order:3;width:100%}.logo{margin-right:auto}nav{gap:16px}}
+@media(max-width:850px){.sub{display:none}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metrics div{padding:9px 14px}.flow article{min-height:128px}.actions .primary{width:100%}#health{order:3;width:100%}.logo{margin-right:auto}nav{gap:16px}}
 @media(max-width:520px){.wrap{width:92%}.fields{grid-template-columns:1fr}.card{padding:15px}.chips span{width:100%}.chips button{font-size:12px;padding:6px}header .wrap{gap:8px}main{padding-top:18px}nav button{font-size:12px}nav{gap:11px;flex-wrap:wrap}.metrics dd{font-size:16px}}
 </style>
 </head>
@@ -35,7 +44,7 @@ h2{font-size:19px;font-weight:650;letter-spacing:-.4px}.scroll{overflow:auto;max
 <span id="health">● Checking gateway…</span><a href="/docs" target="_blank" rel="noopener">/docs ↗</a>
 <a href="https://github.com/Vivek-120604/llm-privacy-gateway" target="_blank" rel="noopener">GitHub ↗</a>
 </div></header>
-<main class="wrap">
+<main class="max-w-6xl mx-auto px-4 sm:px-6 overflow-x-hidden">
 <h1>Security Operations Console</h1>
 <p>Fail-closed, multi-region LLM privacy gateway (US-HIPAA · UK/EU-GDPR · IN-DPDP)</p>
 <nav role="tablist" aria-label="Console">
@@ -50,20 +59,22 @@ h2{font-size:19px;font-weight:650;letter-spacing:-.4px}.scroll{overflow:auto;max
 <button type="button" data-policy="EU-GDPR">EU-GDPR IBAN</button>
 <button type="button" data-policy="US-HIPAA">US-HIPAA Medical</button>
 </div>
-<div class="fields">
-<label>Policy<select id="policy"><option>IN-DPDP</option><option>EU-GDPR</option><option>US-HIPAA</option></select></label>
-<label>Provider<select id="provider"><option value="mock">Mock</option><option value="gemini">Gemini</option><option value="groq">Groq</option></select></label>
-<label>User ID<input id="user" maxlength="80" pattern="[A-Za-z0-9_\-]{1,80}" required spellcheck="false"></label>
-<label>BYOK API Key <span class="hint">· optional</span><input id="secret" type="password" maxlength="1024" autocomplete="off" placeholder="Select a live provider" disabled></label>
+<div class="fields grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 min-w-0">
+<label>Policy<select class="min-w-0" id="policy"><option>IN-DPDP</option><option>EU-GDPR</option><option>US-HIPAA</option></select></label>
+<label>Provider<select class="min-w-0" id="provider"><option value="mock" selected>Mock (Instant Demo)</option><option value="gemini">Gemini</option><option value="groq">Groq</option></select></label>
+<label>User ID<input class="min-w-0" id="user" maxlength="80" pattern="[A-Za-z0-9_\-]{1,80}" required spellcheck="false"></label>
+<label>BYOK API Key <span class="hint" id="keyHint">· optional</span><input class="min-w-0" id="secret" type="password" maxlength="1024" autocomplete="off" placeholder="Select a live provider" disabled></label>
 </div>
-<label>Prompt<textarea id="prompt" rows="3" maxlength="16000" required spellcheck="false"></textarea></label>
+<label id="serverOption" hidden><input type="checkbox" id="serverKey">Use a key configured on this server</label>
+<label>Prompt<textarea class="min-w-0" id="prompt" rows="3" maxlength="16000" required spellcheck="false"></textarea></label>
 <div class="actions"><span class="hint" id="notice">Use synthetic data only. Mock echoes the masked prompt without an external call.</span>
 <button class="primary" id="run">Run Through Gateway →</button></div>
+<div id="feedback" role="alert"></div>
 </form>
-<div class="flow">
-<article><h3><span class="num">01 ·</span> User/HR Raw Input</h3><pre id="raw">Choose a sample or edit the prompt.</pre></article>
-<article><h3><span class="num">02 ·</span> Sent to LLM</h3><pre id="masked">Awaiting gateway run…</pre><span class="badge" id="badge"></span></article>
-<article><h3><span class="num">03 ·</span> Restored Response</h3><pre id="restored">The reply will appear here.</pre></article>
+<div class="flow grid grid-cols-1 md:grid-cols-3 min-w-0">
+<article class="min-w-0"><h3><span class="num">01 ·</span> User/HR Raw Input</h3><pre id="raw">Choose a sample or edit the prompt.</pre></article>
+<article class="min-w-0"><h3><span class="num">02 ·</span> Sent to LLM</h3><pre id="masked">Awaiting gateway run…</pre><span class="badge" id="badge"></span></article>
+<article class="min-w-0"><h3><span class="num">03 ·</span> Restored Response</h3><pre id="restored">The reply will appear here.</pre></article>
 </div>
 <dl class="metrics" aria-live="polite">
 <div><dt>Latency</dt><dd id="latency">—</dd></div><div><dt>Entities Masked</dt><dd id="count">—</dd></div>
@@ -75,10 +86,10 @@ h2{font-size:19px;font-weight:650;letter-spacing:-.4px}.scroll{overflow:auto;max
 <h2 class="mt-2">Check a PAN without sharing it with the agent</h2>
 <p>This local demo uses a synthetic PAN for the current playground user. It replaces that user’s latest mapping. The tool checks format only.</p>
 <button class="primary" id="resolve">Run tool resolution →</button></div>
-<div class="flow">
-<article><h3><span class="num">01 ·</span> Agent request</h3><pre>validate_pan(&quot;&lt;PAN_1&gt;&quot;)</pre></article>
-<article><h3><span class="num">02 ·</span> Inside the trust boundary</h3><pre id="inside">Waiting for a scoped token…</pre><span class="badge">Illustration using the known sample only</span></article>
-<article><h3><span class="num">03 ·</span> Receipt for the LLM</h3><pre id="receipt">No raw value leaves the resolver.</pre></article></div>
+<div class="flow grid grid-cols-1 md:grid-cols-3 min-w-0">
+<article class="min-w-0"><h3><span class="num">01 ·</span> Agent request</h3><pre>validate_pan(&quot;&lt;PAN_1&gt;&quot;)</pre></article>
+<article class="min-w-0"><h3><span class="num">02 ·</span> Inside the trust boundary</h3><pre id="inside">Waiting for a scoped token…</pre><span class="badge">Illustration using the known sample only</span></article>
+<article class="min-w-0"><h3><span class="num">03 ·</span> Receipt for the LLM</h3><pre id="receipt">No raw value leaves the resolver.</pre></article></div>
 </section>
 <section role="tabpanel" id="audit" hidden>
 <div class="card">
@@ -87,7 +98,7 @@ h2{font-size:19px;font-weight:650;letter-spacing:-.4px}.scroll{overflow:auto;max
 <div class="scroll"><table><thead><tr><th>Time (UTC)</th><th>Policy</th><th>Entity</th><th>Action</th><th>Latency</th></tr></thead><tbody id="events"></tbody></table></div>
 </div>
 <div class="card mt-4"><h2>Erase gateway data</h2><p>Remove the selected user’s mappings, consent and history from the active store. Anonymous audit events remain. Public demo memory is instance-local.</p>
-<div class="row"><label>User ID<input id="subject" autocomplete="off" maxlength="80"></label>
+<div class="row"><label>User ID<input class="min-w-0" id="subject" autocomplete="off" maxlength="80"></label>
 <button class="danger self-end" id="erase">Trigger One-Call Erasure</button></div>
 <div id="result" class="mt-3" role="status"></div></div>
 </section>
@@ -108,15 +119,17 @@ async function api(path,options={}){
  const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),10000);
  try{
   const response=await fetch(path,{...options,cache:'no-store',redirect:'error',signal:ctrl.signal});
-  const data=await response.json();
+
   if(!response.ok){
    const messages={400:'Check the user ID, prompt and provider key. Custom live prompts may require BYOK.',401:'Authorization failed. Check the selected provider and key.',404:'Mapping unavailable. Run the demo again.',422:'Check the input format.',429:'Rate limited. Wait and retry or switch to Mock.',502:'The provider did not return a usable reply.',503:'Gateway blocked the run or the provider is unavailable.'};
-   throw new Error(response.status+' · '+(messages[response.status]||'Request failed.'));
+   const timeout=response.status===503 && (await response.json().catch(()=>null))?.detail==='provider timed out';
+   const message=timeout?'Provider timed out. Retry or switch to Mock.':messages[response.status]||'Request failed.';
+   throw Object.assign(new Error(response.status+' · '+message),{status:response.status,timeout});
   }
-  return data;
+  return await response.json();
  }catch(err){
-  if(err.name==='AbortError')throw new Error('Request timed out after 10 seconds.');
-  if(/^\d{3} ·/.test(err.message))throw err;
+  if(ctrl.signal.aborted || err.name==='AbortError')throw Object.assign(new Error('Request timed out after 10 seconds. Please retry.'),{timeout:true});
+  if(err.status)throw err;
   throw new Error('Cannot reach the gateway. Please retry.');
  }finally{clearTimeout(timer)}
 }
@@ -127,25 +140,54 @@ function paint(id,text){
   else node.append(piece);
  }
 }
+// Health lists supported providers, not credentials. Only preselect server
+// funding for the configured demo's exact presets. Other hosts can opt in.
+const publicDemo=location.hostname==='llm-privacy-gateway.vercel.app';
+const serverDefaults=new Set(publicDemo?['gemini','groq']:[]);
+const names={gemini:'Gemini',groq:'Groq'};
+function statusText(label,state='idle'){
+ set('status',label);$('status').dataset.state=state;
+}
+function keyHint(){
+ return names[$('provider').value]+' requires a valid BYOK key. Enter one or switch Provider to Mock.';
+}
+function precheck(){
+ const live=$('provider').value!=='mock';
+ const preset=$('prompt').value===samples[$('policy').value];
+ const eligible=live && (!publicDemo || preset);
+ $('serverOption').hidden=!eligible;
+ const required=live && !(eligible && $('serverKey').checked);
+ set('keyHint',required?'· required':'· optional');
+ if(required && !$('secret').value.trim()){
+  statusText('Key required','warning');set('feedback',keyHint());return false;
+ }
+ return true;
+}
 function clearRun(){
  for(const id of ['raw','masked','restored','latency','count','region'])set(id,'—');
- set('badge','');set('status','Ready');set('error','');
+ $('badge').classList.toggle('ok',false);
+ set('badge','');statusText('Ready');set('feedback','');set('error','');
 }
 function fill(policy){
  $('policy').value=policy;$('prompt').value=samples[policy];
  chips.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.policy===policy)));
- clearRun();set('raw',samples[policy]);set('masked','Awaiting gateway run…');
+ refreshInput();set('masked','Awaiting gateway run…');
 }
 chips.forEach(b=>b.onclick=()=>fill(b.dataset.policy));
-fill('IN-DPDP');
-$('prompt').oninput=()=>{chips.forEach(b=>b.setAttribute('aria-pressed','false'));clearRun();set('raw',$('prompt').value)};
-$('policy').onchange=()=>{chips.forEach(b=>b.setAttribute('aria-pressed','false'));clearRun()};
+function refreshInput(){
+ clearRun();set('raw',$('prompt').value);return precheck();
+}
+$('secret').oninput=$('serverKey').onchange=refreshInput;
+$('prompt').oninput=$('policy').onchange=()=>{
+ chips.forEach(b=>b.setAttribute('aria-pressed','false'));refreshInput();
+};
 $('provider').onchange=()=>{
  const mock=$('provider').value==='mock';
  $('secret').value='';$('secret').disabled=mock;
- $('secret').placeholder=mock?'Select a live provider':'Optional · cleared on run';
+ $('serverKey').checked=serverDefaults.has($('provider').value);
+ $('secret').placeholder=mock?'Select a live provider':'Cleared after each run';
  set('notice',mock?'Mock echoes the masked prompt. No external call.':'Synthetic data only. Masked text goes to the provider. Your key passes through this server for one request.');
- clearRun();
+ refreshInput();
 };
 function chat(user,policy,provider,text,key){
  const headers={'Content-Type':'application/json','X-User-Id':user,'X-Region-Policy':policy,'X-Consent-Purpose':'demo','X-Upstream-Provider':provider};
@@ -161,11 +203,11 @@ async function perform(action){
  try{await action()}catch(e){set('error',e.message)}
  finally{enabled.forEach(b=>b.disabled=false);busy=false}
 }
-$('gateway').onsubmit=e=>{
- e.preventDefault();
- perform(async()=>{
+function runGateway(){
+ return perform(async()=>{
+  if(!refreshInput())return;
   const text=$('prompt').value,secret=$('secret').value.trim();$('secret').value='';
-  clearRun();set('raw',text);set('status','Running…');set('result','');
+  statusText('Running…');set('result','');
   try{
    const data=await chat($('user').value,$('policy').value,$('provider').value,text,secret);
    const meta=data.shieldproxy;
@@ -173,10 +215,20 @@ $('gateway').onsubmit=e=>{
    $('badge').classList.toggle('ok',meta.verified_sample);
    set('badge',meta.verified_sample?'✓ Zero Raw PII Sent · verified sample':'Detected spans masked · coverage unverified');
    set('latency',meta.latency_ms+' ms');set('count',meta.entities);set('region',meta.policy);
-   set('status','200 · '+meta.provider);
-  }catch(error){set('status','Blocked');throw error}
+   statusText('200 · '+meta.provider,'success');
+  }catch(error){
+   const provider=$('provider').value,code=error.status;
+   const keyError=provider!=='mock' && (code===400 || code===401);
+   if(keyError && !secret){
+    serverDefaults.delete(provider);$('serverKey').checked=false;set('keyHint','· required');
+   }
+   const label=error.timeout?'Timed out':code===429?'Rate limited':keyError?'Check key':'Blocked';
+   statusText((code?code+' · ':'')+label,error.timeout||code===429?'warning':'error');
+   set('feedback',keyError?keyHint():(code||error.timeout?error.message:'Gateway request failed. Please retry.'));
+  }
  });
-};
+}
+$('gateway').onsubmit=e=>{e.preventDefault();return runGateway()};
 $('resolve').onclick=()=>perform(async()=>{
  const user=$('user').value;
  set('inside','Checking mapping…');set('receipt','—');set('result','');
@@ -208,11 +260,16 @@ $('erase').onclick=()=>perform(async()=>{
 tabs.forEach((tab,i)=>{
  tab.onclick=()=>{
   tabs.forEach(b=>{b.setAttribute('aria-selected',String(b===tab));$(b.getAttribute('aria-controls')).hidden=b!==tab});
-  set('error','');$('secret').value='';
+  set('error','');
+  if($('secret').value){$('secret').value='';refreshInput()}
   if(i===2){$('subject').value=$('user').value;perform(logs)}
  };
  tab.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();const next=tabs[(i+(e.key==='ArrowRight'?1:2))%3];next.focus();next.click()}};
 });
 api('/health').then(d=>set('health',d.status==='ok'?'● Gateway Active · Fail-Closed':'● Gateway unavailable')).catch(()=>set('health','● Health check unavailable'));
+$('provider').value='mock';
+$('provider').onchange();
+fill('IN-DPDP');
+runGateway();
 </script>
 </body></html>
