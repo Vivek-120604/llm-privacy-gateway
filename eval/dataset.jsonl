@@ -1,0 +1,450 @@
+{"policy": "IN-DPDP", "text": "refund chahiye : pann xyzpt3368b; also call +91‑90865‑59038 pls", "labels": [[22, 32, "PAN"], [44, 59, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek : acct 49396222034272 ??", "labels": [[21, 35, "BANK"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye → aadhar 3001–0080–3549 👍", "labels": [[24, 38, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "pls confirm... upi pay.999@okbank aur acct 1714 31395 71645", "labels": [[19, 33, "UPI"], [43, 59, "BANK"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... SKU ABCD1234Z (ticket 64)", "labels": []}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → order 543212346789 (ticket 74)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 mail demo+7605@example.test / pann ABCPD3543K 👍", "labels": [[19, 41, "EMAIL"], [49, 59, "PAN"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : id 8401–5261–0177; also pay p68 @ ybl ??", "labels": [[17, 31, "AADHAAR"], [42, 51, "UPI"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye 🙏 खाता 3489–37930–17653, mail hi965 @ example.org", "labels": [[22, 38, "BANK"], [45, 64, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... branch SBIN0993377; also adharr 825839449547...", "labels": [[19, 30, "IFSC"], [44, 56, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek → aadhar 3236 3292 9935; also upi pay.493@okbank ??", "labels": [[23, 37, "AADHAAR"], [48, 62, "UPI"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek... pann xyzpt 7144 b, mob +91 80556-79414...", "labels": [[22, 34, "PAN"], [40, 55, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "plz chekc 🙏 dob 04.12.2008", "labels": [[16, 26, "DOB"]]}
+{"policy": "IN-DPDP", "text": "pls confirm : id 8308‑6366‑7771 pls", "labels": [[17, 31, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye 🙏 pay demo32@upi aur account 77247411489001", "labels": [[21, 31, "UPI"], [44, 58, "BANK"]]}
+{"policy": "US-HIPAA", "text": "clinic intake... room 1999 (ticket 49)", "labels": []}
+{"policy": "EU-GDPR", "text": "bitte prüfen : iban DE49-9606-4683-3935-5588-96 / mail hi468 @ example.org", "labels": [[20, 47, "IBAN"], [55, 74, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... pan xyzpt4883b; also call +91 80372–37611 👍", "labels": [[22, 32, "PAN"], [44, 59, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? → account 7663-58678-91941 ??", "labels": [[22, 38, "BANK"]]}
+{"policy": "EU-GDPR", "text": "adresse? : ruf +49 151 602–4541; also vat FRAB459077351 👍", "labels": [[15, 31, "PHONE"], [42, 55, "VAT"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP : call +91–92485–68998 / ifsc abcd-0418500 pls", "labels": [[19, 34, "PHONE"], [42, 54, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 adharr 896411241943 / upi p12 @ ybl pls", "labels": [[21, 33, "AADHAAR"], [40, 49, "UPI"]]}
+{"policy": "IN-DPDP", "text": "pls confirm → अकाउंट 78264831309093 / mail hi768 @ example.org...", "labels": [[21, 35, "BANK"], [43, 62, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... mail demo+6923@example.test / pan ABCPD7078K ??", "labels": [[21, 43, "EMAIL"], [50, 60, "PAN"]]}
+{"policy": "EU-GDPR", "text": "invoice typo → tel +33 6 99 34 78 82 pls", "labels": [[19, 36, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : mail hi092 @ example.org aur pann ABCPD-4230-K!", "labels": [[19, 38, "EMAIL"], [48, 60, "PAN"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : version 1234-5678-900 (ticket 9)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye 🙏 mail demo+4144@example.test aur pann ABCPD 9481 K pls", "labels": [[22, 44, "EMAIL"], [54, 66, "PAN"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 branch abcd‑0733418; also aadhar 863617915147!", "labels": [[22, 34, "IFSC"], [48, 60, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → mob +91 83900 98875; also ifsc abcd0719601!", "labels": [[16, 31, "PHONE"], [43, 54, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 mob +919076739645 👍", "labels": [[19, 32, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 id 3076–0565–6808 / upi demo38@upi pls", "labels": [[17, 31, "AADHAAR"], [38, 48, "UPI"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 ifsc abcd-0037730; also adharr 3549–9331–0163 ??", "labels": [[19, 31, "IFSC"], [45, 59, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "pls confirm... batch 0000-0000-0000 (ticket 289)", "labels": []}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → pan ABCPD-1797-K / mob +91 83261–52757!", "labels": [[19, 31, "PAN"], [38, 53, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → id 3452 7137 2458; also upi pay.355@okbank pls", "labels": [[14, 28, "AADHAAR"], [39, 53, "UPI"]]}
+{"policy": "US-HIPAA", "text": "plz chekc 🙏 dob 11/15/1983 / record MRN-4232579!", "labels": [[16, 26, "DOB"], [36, 47, "MRN"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée... example@localhost (ticket 74)", "labels": []}
+{"policy": "EU-GDPR", "text": "adresse? 🙏 mail demo+6688@example.test aur ruf +33 6 22 72 63 73...", "labels": [[16, 38, "EMAIL"], [47, 64, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "invoice typo... tel +33 6 06-45-03-10!", "labels": [[20, 37, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... ifsc abcd–0140190, id 8322–2346–2566 ??", "labels": [[21, 33, "IFSC"], [38, 52, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → price ₹99.90 (ticket 204)", "labels": []}
+{"policy": "IN-DPDP", "text": "मेरा डेटा : pann xyzpt–7944–b; also call +91-94786-99279", "labels": [[17, 29, "PAN"], [41, 56, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 order 543212346789 (ticket 164)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 mail demo+7847@example.test 👍", "labels": [[19, 41, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : call +91–90232–30379 ??", "labels": [[22, 37, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "chart update... ssn 950-51-9959 / call (202) 555-0111...", "labels": [[20, 31, "SSN"], [39, 53, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : mob +91‑97566‑09060 ??", "labels": [[19, 34, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "adresse?... tel +34 6 06446758; also vat IT21031069398!", "labels": [[16, 30, "PHONE"], [41, 54, "VAT"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye 🙏 pay p98 @ ybl aur खाता 4793 85359 22188 👍", "labels": [[21, 30, "UPI"], [40, 56, "BANK"]]}
+{"policy": "US-HIPAA", "text": "callback? : record mrn: 0687836 ??", "labels": [[19, 31, "MRN"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा... call +91 91325 43517", "labels": [[18, 33, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h?... SKU ABCD1234Z (ticket 154)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 ifsc SBIN-0158584 / aadhar 3723–3285–6415!", "labels": [[16, 28, "IFSC"], [38, 52, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "pls confirm : pay demo96@upi / acct 3865 95367 33992!", "labels": [[18, 28, "UPI"], [36, 52, "BANK"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → bank 9314‑37307‑52219; also mail demo+0751@example.test", "labels": [[20, 36, "BANK"], [48, 70, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "pls confirm... खाता 3853‑04458‑48198, mail demo+1849@example.test!", "labels": [[20, 36, "BANK"], [43, 65, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 अकाउंट 26645996713567 aur mail demo+6912@example.test!", "labels": [[18, 32, "BANK"], [42, 64, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "pls confirme : tax FRAB685554040, ip 203.0.113.21...", "labels": [[19, 32, "VAT"], [37, 49, "IP"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → order 543212346789 (ticket 44)", "labels": []}
+{"policy": "IN-DPDP", "text": "मेरा डेटा : ref ABCDE123Z (ticket 89)", "labels": []}
+{"policy": "EU-GDPR", "text": "invoice typo → release v3.1.4 (ticket 19)", "labels": []}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 mail demo+6761@example.test / pan ABCPD‑9361‑K", "labels": [[21, 43, "EMAIL"], [50, 62, "PAN"]]}
+{"policy": "US-HIPAA", "text": "plz chekc : call (202) 555-0114 ??", "labels": [[17, 31, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "clinic intake 🙏 record MRN A8104698 / email hi392 @ example.org pls", "labels": [[23, 35, "MRN"], [44, 63, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "plz chekc → ext 555-0100 (ticket 19)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye : call +91 99349 30048; also ifsc SBIN-0812040...", "labels": [[22, 37, "PHONE"], [49, 61, "IFSC"]]}
+{"policy": "US-HIPAA", "text": "callback? : social 968-73-9877 aur phone 202.555.0175 ??", "labels": [[19, 30, "SSN"], [41, 53, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 mail hi293 @ example.org ??", "labels": [[19, 38, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "adresse? : iban DE91‑9036‑2755‑7910‑1613‑38; also mail demo+7803@example.test", "labels": [[16, 43, "IBAN"], [55, 77, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h?... bank 4969 26427 72163; also mail hi574 @ example.org!", "labels": [[20, 36, "BANK"], [48, 67, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... pan xyzpt–0770–b / call +91 95265 70712!", "labels": [[16, 28, "PAN"], [36, 51, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye → pan xyzpt–0033–b, call +91 81344‑86780!", "labels": [[21, 33, "PAN"], [40, 55, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → SKU ABCD1234Z (ticket 214)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye... mob +91 88815 95038, branch SBIN‑0875922 👍", "labels": [[22, 37, "PHONE"], [46, 58, "IFSC"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée : ruf +49 151 048-9794!", "labels": [[22, 38, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : order 543212346789 (ticket 284)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 pann ABCPD-4719-K pls", "labels": [[19, 31, "PAN"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... mob +91 84662–12462 aur branch abcd 0092726 pls", "labels": [[22, 37, "PHONE"], [49, 61, "IFSC"]]}
+{"policy": "EU-GDPR", "text": "verifica esto... vat IT33598740694, host 203.0.113.27 pls", "labels": [[21, 34, "VAT"], [41, 53, "IP"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... mail demo+0271@example.test aur pann xyzpt–7529–b", "labels": [[21, 43, "EMAIL"], [53, 65, "PAN"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye → ref ABCDE123Z (ticket 29)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP → mail demo+8495@example.test", "labels": [[19, 41, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "adresse? 🙏 ip 192.0.2.155 aur iban DE23230026668428993034!", "labels": [[14, 25, "IP"], [35, 57, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 mail demo+6115@example.test; also pann xyzpt‑7524‑b", "labels": [[16, 38, "EMAIL"], [50, 62, "PAN"]]}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 branch abcd0038931 / adharr 3043-7069-8484...", "labels": [[21, 32, "IFSC"], [42, 56, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye → price ₹99.90 (ticket 234)", "labels": []}
+{"policy": "IN-DPDP", "text": "bhai plz chek... account 7085-89047-31605; also mail hi101 @ example.org!", "labels": [[25, 41, "BANK"], [53, 72, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP : ref ABCDE123Z (ticket 149)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye 🙏 upi demo90@upi...", "labels": [[21, 31, "UPI"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा 🙏 branch abcd 0904966 pls", "labels": [[19, 31, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 order 543212346789 (ticket 14)", "labels": []}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : account 2542 38327 23858 / mail demo+6918@example.test...", "labels": [[23, 39, "BANK"], [47, 69, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "callback? 🙏 case MRN-23 (ticket 64)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye : branch SBIN 0339355 aur adharr 3232 8269 0845 ??", "labels": [[24, 36, "IFSC"], [48, 62, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → ref ABCDE123Z (ticket 179)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo : version 1234-5678-900 (ticket 249)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm : aadhar 8128–6727–9518 aur pay demo37@upi 👍", "labels": [[21, 35, "AADHAAR"], [44, 54, "UPI"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → call +91 82045‑14483...", "labels": [[19, 34, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 mob +91 86586 94078 / ifsc SBIN-0067863!", "labels": [[18, 33, "PHONE"], [41, 53, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... mail demo+6963@example.test pls", "labels": [[21, 43, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "plz chekc → email demo+2911@example.test / ssn 983143927 ??", "labels": [[18, 40, "EMAIL"], [47, 56, "SSN"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek → pay p12 @ ybl", "labels": [[20, 29, "UPI"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek... id 8207-5620-9440", "labels": [[20, 34, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h?... version 1234-5678-900 (ticket 99)", "labels": []}
+{"policy": "EU-GDPR", "text": "bitte prüfen → vat FRAB047622431, host 203.0.113.22 👍", "labels": [[19, 32, "VAT"], [39, 51, "IP"]]}
+{"policy": "EU-GDPR", "text": "invoice typo 🙏 tax FRAB899529251 / host 192.0.2.179...", "labels": [[19, 32, "VAT"], [40, 51, "IP"]]}
+{"policy": "EU-GDPR", "text": "verifica esto 🙏 tax FRAB437378357", "labels": [[20, 33, "VAT"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... bank 15528989795024 / mail hi440 @ example.org 👍", "labels": [[21, 35, "BANK"], [43, 62, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → upi p51 @ ybl 👍", "labels": [[18, 27, "UPI"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा 🙏 call +91 90397 49912; also ifsc SBIN-0246477...", "labels": [[17, 32, "PHONE"], [44, 56, "IFSC"]]}
+{"policy": "US-HIPAA", "text": "callback? → email demo+4326@example.test aur ssn 962 19 0497", "labels": [[18, 40, "EMAIL"], [49, 60, "SSN"]]}
+{"policy": "US-HIPAA", "text": "callback? → ssn 917691667...", "labels": [[16, 25, "SSN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → bank 2440 34717 11485; also mail hi757 @ example.org 👍", "labels": [[16, 32, "BANK"], [44, 63, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "pls confirm : pan xyzpt‑9068‑b / call +91–95597–12922", "labels": [[18, 30, "PAN"], [38, 53, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : mail hi524 @ example.org aur pan xyzpt‑9650‑b", "labels": [[22, 41, "EMAIL"], [50, 62, "PAN"]]}
+{"policy": "US-HIPAA", "text": "verify details... email hi677 @ example.org; also ssn 954–59–5142!", "labels": [[24, 43, "EMAIL"], [54, 65, "SSN"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : mob +919179724695 aur branch SBIN‑0658068", "labels": [[21, 34, "PHONE"], [46, 58, "IFSC"]]}
+{"policy": "EU-GDPR", "text": "pls confirme : iban DE32‑6344‑9523‑8343‑6055‑52 👍", "labels": [[20, 47, "IBAN"]]}
+{"policy": "US-HIPAA", "text": "patient msg → social 930-85-1236 / phone +1 202 555 0177 ??", "labels": [[21, 32, "SSN"], [41, 56, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "adresse? 🙏 host 203.0.113.28 / iban DE40–8258–0158–5512–6906–78", "labels": [[16, 28, "IP"], [36, 63, "IBAN"]]}
+{"policy": "US-HIPAA", "text": "clinic intake... dob 04.13.2007!", "labels": [[21, 31, "DOB"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye 🙏 upi demo39@upi aur acct 9322–53571–28346 pls", "labels": [[21, 31, "UPI"], [41, 57, "BANK"]]}
+{"policy": "US-HIPAA", "text": "callback? : email hi548 @ example.org ??", "labels": [[18, 37, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 branch SBIN–0690012!", "labels": [[22, 34, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 pann xyzpt6364b; also mob +91‑92844‑55479 ??", "labels": [[16, 26, "PAN"], [37, 52, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "plz chekc → phone (202) 555-0131 pls", "labels": [[18, 32, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → mail demo+5887@example.test; also pan ABCPD‑2359‑K!", "labels": [[16, 38, "EMAIL"], [49, 61, "PAN"]]}
+{"policy": "US-HIPAA", "text": "callback? → social 921‑51‑3918 ??", "labels": [[19, 30, "SSN"]]}
+{"policy": "IN-DPDP", "text": "pls confirm : pay pay.271@okbank; also a/c 5855–24377–18619 ??", "labels": [[18, 32, "UPI"], [43, 59, "BANK"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée : host 300.1.2.3 (ticket 34)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP → ifsc abcd 0652713", "labels": [[19, 31, "IFSC"]]}
+{"policy": "EU-GDPR", "text": "bitte prüfen : vat IT93471720231 ??", "labels": [[19, 32, "VAT"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP... upi pay.194@okbank pls", "labels": [[19, 33, "UPI"]]}
+{"policy": "US-HIPAA", "text": "patient msg 🙏 social 925–74–8122, phone +1 202 555 0143 pls", "labels": [[21, 32, "SSN"], [40, 55, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "pls confirm → mail hi111 @ example.org, pan ABCPD5383K 👍", "labels": [[19, 38, "EMAIL"], [44, 54, "PAN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... id 3631 2686 3889, pay pay.244@okbank", "labels": [[15, 29, "AADHAAR"], [35, 49, "UPI"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 batch 0000-0000-0000 (ticket 229)", "labels": []}
+{"policy": "EU-GDPR", "text": "pls confirme : DE12345678 (ticket 14)", "labels": []}
+{"policy": "EU-GDPR", "text": "verifica esto → mail hi835 @ example.org 👍", "labels": [[21, 40, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "chart update → file MRN-7520166, email demo+2072@example.test 👍", "labels": [[20, 31, "MRN"], [39, 61, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा 🙏 branch SBIN–0312264; also id 3518–0226–0547 pls", "labels": [[19, 31, "IFSC"], [41, 55, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 upi pay.170@okbank!", "labels": [[19, 33, "UPI"]]}
+{"policy": "US-HIPAA", "text": "patient msg... ssn 960-89-8153 aur phone (202) 555-0194!", "labels": [[19, 30, "SSN"], [41, 55, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek → call +91‑91787‑79308 aur ifsc SBIN0421712", "labels": [[21, 36, "PHONE"], [46, 57, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा 🙏 call +91 83265-10535 / branch abcd‑0337022 ??", "labels": [[17, 32, "PHONE"], [42, 54, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → pay demo96@upi / acct 8614–37015–31098!", "labels": [[15, 25, "UPI"], [33, 49, "BANK"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... pann xyzpt‑8078‑b / call +91 8294343894 ??", "labels": [[21, 33, "PAN"], [41, 55, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée : tax FRAB325848934 👍", "labels": [[22, 35, "VAT"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP : खाता 3168–91275–09749 pls", "labels": [[19, 35, "BANK"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? → pan xyzpt9253b!", "labels": [[18, 28, "PAN"]]}
+{"policy": "US-HIPAA", "text": "chart update 🙏 record MRN-4542715; also email hi362 @ example.org!", "labels": [[22, 33, "MRN"], [46, 65, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : upi p07 @ ybl; also अकाउंट 2420–71363–33775 👍", "labels": [[18, 27, "UPI"], [41, 57, "BANK"]]}
+{"policy": "US-HIPAA", "text": "patient msg → born 11/19/1980 pls", "labels": [[19, 29, "DOB"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 pay demo84@upi aur account 48598348765304", "labels": [[15, 25, "UPI"], [38, 52, "BANK"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → upi p74 @ ybl / acct 5074-36268-90342...", "labels": [[19, 28, "UPI"], [36, 52, "BANK"]]}
+{"policy": "US-HIPAA", "text": "plz chekc... file mrn: 4617129 pls", "labels": [[18, 30, "MRN"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : branch abcd–0087624; also aadhar 806901068385", "labels": [[21, 33, "IFSC"], [47, 59, "AADHAAR"]]}
+{"policy": "US-HIPAA", "text": "clinic intake → release 2024-06-01 (ticket 34)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP... a/c 9921 82933 18466 pls", "labels": [[19, 35, "BANK"]]}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 branch SBIN0501227 / adharr 8048‑5531‑7784!", "labels": [[21, 32, "IFSC"], [42, 56, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP... mob +91-91406-61287, ifsc abcd–0367332", "labels": [[19, 34, "PHONE"], [41, 53, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → price ₹99.90 (ticket 174)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP... adharr 325362468715 pls", "labels": [[22, 34, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 aadhar 3676 0303 4230 / upi demo93@upi 👍", "labels": [[23, 37, "AADHAAR"], [44, 54, "UPI"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye → call +91‑96900‑21737; also ifsc SBIN‑0108503...", "labels": [[22, 37, "PHONE"], [49, 61, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 branch abcd–0515949 aur adharr 874897144496...", "labels": [[21, 33, "IFSC"], [45, 57, "AADHAAR"]]}
+{"policy": "EU-GDPR", "text": "invoice typo... mail hi517 @ example.org aur ruf +49 151 062–9778 pls", "labels": [[21, 40, "EMAIL"], [49, 65, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "verify details → ssn 919-57-3151", "labels": [[21, 32, "SSN"]]}
+{"policy": "EU-GDPR", "text": "verifica esto... DE12345678 (ticket 39)", "labels": []}
+{"policy": "IN-DPDP", "text": "yeh thik h? : pay p54 @ ybl; also a/c 3759 75858 56909 ??", "labels": [[18, 27, "UPI"], [38, 54, "BANK"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : pan xyzpt‑0658‑b 👍", "labels": [[19, 31, "PAN"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h?... branch abcd 0367656 aur aadhar 3862 7540 4480 pls", "labels": [[22, 34, "IFSC"], [46, 60, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → acct 2791-68588-67589...", "labels": [[20, 36, "BANK"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → pay demo96@upi; also खाता 1696-42731-04356!", "labels": [[16, 26, "UPI"], [38, 54, "BANK"]]}
+{"policy": "US-HIPAA", "text": "patient msg 🙏 email demo+3054@example.test aur ssn 950927171...", "labels": [[20, 42, "EMAIL"], [51, 60, "SSN"]]}
+{"policy": "US-HIPAA", "text": "callback?... invoice 123-45-123 (ticket 54)", "labels": []}
+{"policy": "US-HIPAA", "text": "verify details : email demo+2888@example.test 👍", "labels": [[23, 45, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... version 1234-5678-900 (ticket 69)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP : id 3811 7752 4993 👍", "labels": [[17, 31, "AADHAAR"]]}
+{"policy": "EU-GDPR", "text": "verifica esto... ip 192.0.2.184 aur iban DE20-4820-7179-0714-7378-85 ??", "labels": [[20, 31, "IP"], [41, 68, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 mob +91 85217–68723; also branch SBIN-0304776 pls", "labels": [[18, 33, "PHONE"], [47, 59, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → pann ABCPD6439K...", "labels": [[20, 30, "PAN"]]}
+{"policy": "EU-GDPR", "text": "pls confirme 🙏 ip 203.0.113.23 / iban DE96 5154 8811 2073 9848 49!", "labels": [[18, 30, "IP"], [38, 65, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → order 543212346789 (ticket 104)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP → upi p62 @ ybl aur अकाउंट 9667‑11012‑94244!", "labels": [[18, 27, "UPI"], [39, 55, "BANK"]]}
+{"policy": "EU-GDPR", "text": "bitte prüfen : mail hi734 @ example.org!", "labels": [[20, 39, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : id 3145–3991–0290 aur pay p91 @ ybl 👍", "labels": [[18, 32, "AADHAAR"], [41, 50, "UPI"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... price ₹99.90 (ticket 84)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP : mail demo+6576@example.test aur pan xyzpt–7225–b 👍", "labels": [[19, 41, "EMAIL"], [50, 62, "PAN"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP... pann ABCPD 7650 K!", "labels": [[20, 32, "PAN"]]}
+{"policy": "EU-GDPR", "text": "pls confirme : mail hi496 @ example.org pls", "labels": [[20, 39, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → upi demo24@upi pls", "labels": [[16, 26, "UPI"]]}
+{"policy": "EU-GDPR", "text": "bitte prüfen... mail demo+2302@example.test / tel +34 6 42 94 86 81!", "labels": [[21, 43, "EMAIL"], [50, 67, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : branch SBIN‑0673103, adharr 3688-4886-3993", "labels": [[21, 33, "IFSC"], [42, 56, "AADHAAR"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée : host 192.0.2.136!", "labels": [[23, 34, "IP"]]}
+{"policy": "US-HIPAA", "text": "callback? → born 11/11/1984 aur file mrn: 8898138", "labels": [[17, 27, "DOB"], [37, 49, "MRN"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek → खाता 7690 22298 25095, mail demo+3931@example.test!", "labels": [[21, 37, "BANK"], [44, 66, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "clinic intake → room 1999 (ticket 74)", "labels": []}
+{"policy": "IN-DPDP", "text": "मेरा डेटा 🙏 pan xyzpt–7391–b aur call +91‑92680‑94030!", "labels": [[16, 28, "PAN"], [38, 53, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → batch 0000-0000-0000 (ticket 19)", "labels": []}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 aadhar 331340402344; also pay pay.728@okbank 👍", "labels": [[21, 33, "AADHAAR"], [44, 58, "UPI"]]}
+{"policy": "US-HIPAA", "text": "callback? → call +1 202 555 0118; also dob 04.14.2005", "labels": [[17, 32, "PHONE"], [43, 53, "DOB"]]}
+{"policy": "IN-DPDP", "text": "pls confirm → price ₹99.90 (ticket 294)", "labels": []}
+{"policy": "IN-DPDP", "text": "yeh thik h?... upi p19 @ ybl, account 7394‑91376‑21283 👍", "labels": [[19, 28, "UPI"], [38, 54, "BANK"]]}
+{"policy": "EU-GDPR", "text": "pls confirme 🙏 iban DE59‑6406‑1891‑8275‑2162‑17; also mail demo+4127@example.test ??", "labels": [[20, 47, "IBAN"], [59, 81, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... खाता 97477705076995; also mail demo+7119@example.test!", "labels": [[17, 31, "BANK"], [43, 65, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "verifica esto : host 192.0.2.158 pls", "labels": [[21, 32, "IP"]]}
+{"policy": "US-HIPAA", "text": "clinic intake... file MRN-4085930...", "labels": [[22, 33, "MRN"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → call +91 8174370289; also branch abcd‑0146671", "labels": [[17, 31, "PHONE"], [45, 57, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek : mob +919956764139 aur branch SBIN 0004518 pls", "labels": [[20, 33, "PHONE"], [45, 57, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → mob +91 94916 75719", "labels": [[18, 33, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée : tel +33 6 13–94–25–17, tax IT15001999536 👍", "labels": [[22, 39, "PHONE"], [45, 58, "VAT"]]}
+{"policy": "US-HIPAA", "text": "patient msg... born 11/16/1986 / file MRN-0905897", "labels": [[20, 30, "DOB"], [38, 49, "MRN"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP : call +91 83348‑19247; also ifsc abcd‑0746657", "labels": [[19, 34, "PHONE"], [46, 58, "IFSC"]]}
+{"policy": "EU-GDPR", "text": "adresse? : mail demo+8936@example.test...", "labels": [[16, 38, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → mail demo+8729@example.test!", "labels": [[16, 38, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → call +91 80814‑88437 / branch SBIN0489801...", "labels": [[20, 35, "PHONE"], [45, 56, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 id 8757 0729 9994 pls", "labels": [[19, 33, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... upi demo12@upi ??", "labels": [[16, 26, "UPI"]]}
+{"policy": "US-HIPAA", "text": "callback? : email hi330 @ example.org, social 975‑16‑1523 ??", "labels": [[18, 37, "EMAIL"], [46, 57, "SSN"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek : adharr 380147976769 aur pay pay.194@okbank", "labels": [[23, 35, "AADHAAR"], [44, 58, "UPI"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा : mob +91 83136 15171 aur branch SBIN 0636028!", "labels": [[16, 31, "PHONE"], [43, 55, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : aadhar 828180702776 aur pay pay.912@okbank...", "labels": [[24, 36, "AADHAAR"], [45, 59, "UPI"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... pan xyzpt6815b!", "labels": [[22, 32, "PAN"]]}
+{"policy": "US-HIPAA", "text": "callback? → phone +1 202 555 0124, born 11/11/1987...", "labels": [[18, 33, "PHONE"], [40, 50, "DOB"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 call +91-95394-91765 aur ifsc SBIN 0467383 pls", "labels": [[19, 34, "PHONE"], [44, 56, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... price ₹99.90 (ticket 54)", "labels": []}
+{"policy": "IN-DPDP", "text": "yeh thik h? → aadhar 3975-4555-5814 aur upi pay.759@okbank ??", "labels": [[21, 35, "AADHAAR"], [44, 58, "UPI"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h?... mail demo+4943@example.test / pan xyzpt–9595–b ??", "labels": [[20, 42, "EMAIL"], [49, 61, "PAN"]]}
+{"policy": "US-HIPAA", "text": "plz chekc → call (202) 555-0115 / dob 04.17.2009 ??", "labels": [[17, 31, "PHONE"], [38, 48, "DOB"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... pann ABCPD–8943–K; also call +91 91706 36655 pls", "labels": [[23, 35, "PAN"], [47, 62, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "bitte prüfen → ip 203.0.113.26", "labels": [[18, 30, "IP"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... branch SBIN-0783050!", "labels": [[25, 37, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo : ifsc SBIN0392050 aur aadhar 8606‑3080‑7727", "labels": [[16, 27, "IFSC"], [39, 53, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP : mob +919174473280 pls", "labels": [[18, 31, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP... ref ABCDE123Z (ticket 209)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo : ref ABCDE123Z (ticket 239)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye 🙏 mail demo+2588@example.test 👍", "labels": [[22, 44, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "clinic intake... record MRN A0486535, email demo+3637@example.test!", "labels": [[24, 36, "MRN"], [44, 66, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → खाता 3441-62338-83057 👍", "labels": [[17, 33, "BANK"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा : acct 3610 61026 71411 ??", "labels": [[17, 33, "BANK"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek... mail demo+8323@example.test!", "labels": [[22, 44, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek : mail hi440 @ example.org, pan ABCPD-6097-K ??", "labels": [[21, 40, "EMAIL"], [46, 58, "PAN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... pay demo39@upi", "labels": [[16, 26, "UPI"]]}
+{"policy": "US-HIPAA", "text": "plz chekc : case MRN-23 (ticket 39)", "labels": []}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 pan ABCPD‑8512‑K pls", "labels": [[20, 32, "PAN"]]}
+{"policy": "US-HIPAA", "text": "chart update... social 967–97–1900, phone 202.555.0176...", "labels": [[23, 34, "SSN"], [42, 54, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "clinic intake... file MRN A4954904 aur email hi798 @ example.org 👍", "labels": [[22, 34, "MRN"], [45, 64, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "chart update 🙏 born 04.15.2003 aur record mrn: 4843027", "labels": [[20, 30, "DOB"], [42, 54, "MRN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 version 1234-5678-900 (ticket 39)", "labels": []}
+{"policy": "US-HIPAA", "text": "chart update : ext 555-0100 (ticket 69)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm → pan ABCPD–3390–K, mob +91 88826-61999...", "labels": [[18, 30, "PAN"], [36, 51, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा : account 6424–51666–96449, mail hi677 @ example.org ??", "labels": [[20, 36, "BANK"], [43, 62, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek → aadhar 3931‑1699‑8502 👍", "labels": [[23, 37, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : call +91 88485–03973 ??", "labels": [[19, 34, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "plz chekc... call +1 202 555 0132, dob 11/12/1984 👍", "labels": [[18, 33, "PHONE"], [39, 49, "DOB"]]}
+{"policy": "EU-GDPR", "text": "pls confirme → ruf +34 6 36-38-97-08, tax FRAB580786241 pls", "labels": [[19, 36, "PHONE"], [42, 55, "VAT"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → ref ABCDE123Z (ticket 59)", "labels": []}
+{"policy": "IN-DPDP", "text": "yeh thik h?... order 543212346789 (ticket 224)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm → mail hi855 @ example.org aur pan ABCPD 2843 K ??", "labels": [[19, 38, "EMAIL"], [47, 59, "PAN"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : pan xyzpt‑1480‑b ??", "labels": [[18, 30, "PAN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → adharr 3502‑2784‑0173; also pay p45 @ ybl!", "labels": [[18, 32, "AADHAAR"], [43, 52, "UPI"]]}
+{"policy": "EU-GDPR", "text": "invoice typo : DE12345678 (ticket 64)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 batch 0000-0000-0000 (ticket 49)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 a/c 59497177975289 / mail hi681 @ example.org...", "labels": [[18, 32, "BANK"], [40, 59, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée 🙏 example@localhost (ticket 24)", "labels": []}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → branch SBIN-0675013!", "labels": [[22, 34, "IFSC"]]}
+{"policy": "EU-GDPR", "text": "adresse?... iban NL32-DEMO-2301-6312-47; also mail demo+8173@example.test...", "labels": [[17, 39, "IBAN"], [51, 73, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "verifica esto 🙏 build 1.2.3.4 (ticket 29)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye... SKU ABCD1234Z (ticket 124)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo → SKU ABCD1234Z (ticket 34)", "labels": []}
+{"policy": "EU-GDPR", "text": "invoice typo... release v3.1.4 (ticket 69)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP : version 1234-5678-900 (ticket 159)", "labels": []}
+{"policy": "IN-DPDP", "text": "bhai plz chek... pan ABCPD3629K, mob +919766065251 ??", "labels": [[21, 31, "PAN"], [37, 50, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा... ref ABCDE123Z (ticket 119)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 a/c 0420-45235-51127 / mail hi202 @ example.org 👍", "labels": [[18, 34, "BANK"], [42, 61, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... mail demo+7717@example.test, pan xyzpt6692b...", "labels": [[23, 45, "EMAIL"], [51, 61, "PAN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo : upi demo24@upi!", "labels": [[15, 25, "UPI"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 upi p88 @ ybl / bank 1358–96947–70382!", "labels": [[18, 27, "UPI"], [35, 51, "BANK"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 aadhar 3823‑9002‑1227 aur upi demo00@upi pls", "labels": [[21, 35, "AADHAAR"], [44, 54, "UPI"]]}
+{"policy": "US-HIPAA", "text": "plz chekc → file MRN A2523670 pls", "labels": [[17, 29, "MRN"]]}
+{"policy": "US-HIPAA", "text": "plz chekc 🙏 dob 1996-04-17, file MRN-1441207 pls", "labels": [[16, 26, "DOB"], [33, 44, "MRN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... price ₹99.90 (ticket 144)", "labels": []}
+{"policy": "US-HIPAA", "text": "callback?... release 2024-06-01 (ticket 59)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye... ifsc abcd 0338004 aur adharr 8266‑4926‑8185 ??", "labels": [[23, 35, "IFSC"], [47, 61, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → order 543212346789 (ticket 134)", "labels": []}
+{"policy": "US-HIPAA", "text": "chart update 🙏 file mrn: 2574816 aur email demo+5669@example.test", "labels": [[20, 32, "MRN"], [43, 65, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... mail demo+6951@example.test!", "labels": [[21, 43, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → ifsc abcd–0081481; also id 341672079761 👍", "labels": [[20, 32, "IFSC"], [42, 54, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 adharr 8928-2303-6485, upi p21 @ ybl", "labels": [[21, 35, "AADHAAR"], [41, 50, "UPI"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée : tel +49 151 297‑8677; also tax IT66977624571 👍", "labels": [[22, 38, "PHONE"], [49, 62, "VAT"]]}
+{"policy": "EU-GDPR", "text": "invoice typo 🙏 iban NL05-DEMO-4096-0456-42...", "labels": [[20, 42, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek → mail demo+4047@example.test", "labels": [[21, 43, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "verify details : email hi130 @ example.org, ssn 994-21-6411...", "labels": [[23, 42, "EMAIL"], [48, 59, "SSN"]]}
+{"policy": "EU-GDPR", "text": "invoice typo : iban DE37‑2244‑8152‑5360‑3025‑60 pls", "labels": [[20, 47, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 version 1234-5678-900 (ticket 219)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 call +91‑96042‑26781 👍", "labels": [[16, 31, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : adharr 3770‑3833‑4607, upi p85 @ ybl...", "labels": [[22, 36, "AADHAAR"], [42, 51, "UPI"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 batch 0000-0000-0000 (ticket 169)", "labels": []}
+{"policy": "EU-GDPR", "text": "bitte prüfen... tel +34 6 88–06–29–09; also vat IT80937103678 ??", "labels": [[20, 37, "PHONE"], [48, 61, "VAT"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 upi demo93@upi, अकाउंट 9667‑16903‑32519 pls", "labels": [[20, 30, "UPI"], [39, 55, "BANK"]]}
+{"policy": "EU-GDPR", "text": "pls confirme... mail demo+6380@example.test aur ruf +49 151 5799586...", "labels": [[21, 43, "EMAIL"], [52, 67, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek : acct 5495-28641-01634 pls", "labels": [[21, 37, "BANK"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h?... mob +91 88353–46301 pls", "labels": [[19, 34, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 pann xyzpt‑0428‑b ??", "labels": [[20, 32, "PAN"]]}
+{"policy": "IN-DPDP", "text": "pls confirm... version 1234-5678-900 (ticket 129)", "labels": []}
+{"policy": "IN-DPDP", "text": "verify ASAP → mail hi726 @ example.org aur pann xyzpt-8520-b...", "labels": [[19, 38, "EMAIL"], [48, 60, "PAN"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 upi pay.906@okbank; also bank 4849 18097 49896 ??", "labels": [[18, 32, "UPI"], [44, 60, "BANK"]]}
+{"policy": "IN-DPDP", "text": "pls confirm... branch abcd–0500946!", "labels": [[22, 34, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... ifsc abcd-0348561", "labels": [[17, 29, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : order 543212346789 (ticket 194)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 ifsc abcd–0953731, aadhar 3394-3695-6667 pls", "labels": [[19, 31, "IFSC"], [40, 54, "AADHAAR"]]}
+{"policy": "US-HIPAA", "text": "patient msg : email hi707 @ example.org, social 999‑96‑1308 pls", "labels": [[20, 39, "EMAIL"], [48, 59, "SSN"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 account 7272 22766 69083, mail hi238 @ example.org!", "labels": [[22, 38, "BANK"], [45, 64, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "callback? → email demo+6412@example.test, social 931–44–1230...", "labels": [[18, 40, "EMAIL"], [49, 60, "SSN"]]}
+{"policy": "US-HIPAA", "text": "patient msg... email hi501 @ example.org!", "labels": [[21, 40, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : branch SBIN0280256...", "labels": [[24, 35, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... adharr 8135 6414 8150; also pay p41 @ ybl", "labels": [[23, 37, "AADHAAR"], [48, 57, "UPI"]]}
+{"policy": "US-HIPAA", "text": "verify details : ssn 933239698, phone (202) 555-0113!", "labels": [[21, 30, "SSN"], [38, 52, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 pay p33 @ ybl; also अकाउंट 0053-14016-06763!", "labels": [[19, 28, "UPI"], [42, 58, "BANK"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : id 3895‑6293‑6325", "labels": [[20, 34, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo 🙏 aadhar 8075 5413 9180 ??", "labels": [[18, 32, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 aadhar 8821‑5632‑3575 aur pay p81 @ ybl", "labels": [[21, 35, "AADHAAR"], [44, 53, "UPI"]]}
+{"policy": "IN-DPDP", "text": "pls confirm → bank 1219-09159-67484 pls", "labels": [[19, 35, "BANK"]]}
+{"policy": "EU-GDPR", "text": "pls confirme : vat DE269 633 288; also host 203.0.113.24 ??", "labels": [[19, 32, "VAT"], [44, 56, "IP"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : branch abcd-0410203; also id 3860–3975–7229 👍", "labels": [[22, 34, "IFSC"], [44, 58, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye 🙏 price ₹99.90 (ticket 264)", "labels": []}
+{"policy": "EU-GDPR", "text": "pls confirme... ip 192.0.2.177 / iban NL99‑DEMO‑6295‑5144‑09", "labels": [[19, 30, "IP"], [38, 60, "IBAN"]]}
+{"policy": "EU-GDPR", "text": "invoice typo → mail hi046 @ example.org aur tel +49 151 6982140...", "labels": [[20, 39, "EMAIL"], [48, 63, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée 🙏 iban DE97373003053062159418, mail hi646 @ example.org!", "labels": [[23, 45, "IBAN"], [52, 71, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "pls confirme... release v3.1.4 (ticket 44)", "labels": []}
+{"policy": "EU-GDPR", "text": "invoice typo → build 1.2.3.4 (ticket 54)", "labels": []}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → खाता 29959477423159; also mail demo+8358@example.test 👍", "labels": [[20, 34, "BANK"], [46, 68, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा : upi demo31@upi 👍", "labels": [[16, 26, "UPI"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo... pay pay.909@okbank pls", "labels": [[16, 30, "UPI"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek → aadhar 329279851932 aur pay demo10@upi...", "labels": [[23, 35, "AADHAAR"], [44, 54, "UPI"]]}
+{"policy": "US-HIPAA", "text": "patient msg → phone (202) 555-0118; also dob 1994-04-19 pls", "labels": [[20, 34, "PHONE"], [45, 55, "DOB"]]}
+{"policy": "US-HIPAA", "text": "plz chekc : dob 1998-04-15; also file MRN-9035659...", "labels": [[16, 26, "DOB"], [38, 49, "MRN"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek : pay demo85@upi aur अकाउंट 7694-02203-71035 👍", "labels": [[20, 30, "UPI"], [42, 58, "BANK"]]}
+{"policy": "EU-GDPR", "text": "adresse? 🙏 iban DE49‑1916‑6509‑6648‑8487‑32; also mail demo+2440@example.test pls", "labels": [[16, 43, "IBAN"], [55, 77, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "patient msg 🙏 record MRN-8196983, email demo+5248@example.test", "labels": [[21, 32, "MRN"], [40, 62, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... acct 8598‑94739‑79616 / mail hi253 @ example.org...", "labels": [[23, 39, "BANK"], [47, 66, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "verifica esto 🙏 iban DE76–3534–9575–9420–0870–10; also mail hi586 @ example.org", "labels": [[21, 48, "IBAN"], [60, 79, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "clinic intake... born 1996-04-19; also file MRN-1457183 pls", "labels": [[22, 32, "DOB"], [44, 55, "MRN"]]}
+{"policy": "EU-GDPR", "text": "verifica esto 🙏 host 192.0.2.168 / iban DE54 8980 7173 6372 0286 20!", "labels": [[21, 32, "IP"], [40, 67, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... pay pay.172@okbank; also खाता 4484-11850-50671 ??", "labels": [[20, 34, "UPI"], [46, 62, "BANK"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → adharr 813951564488 / pay demo73@upi!", "labels": [[22, 34, "AADHAAR"], [41, 51, "UPI"]]}
+{"policy": "EU-GDPR", "text": "invoice typo... host 192.0.2.142...", "labels": [[21, 32, "IP"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... pan xyzpt 1970 b aur mob +91 93741 41003 pls", "labels": [[20, 32, "PAN"], [41, 56, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : branch SBIN0398361, id 8511-4428-7309 👍", "labels": [[22, 33, "IFSC"], [38, 52, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP : version 1234-5678-900 (ticket 189)", "labels": []}
+{"policy": "IN-DPDP", "text": "bhai plz chek... branch SBIN 0142846; also id 8147–6778–7687 👍", "labels": [[24, 36, "IFSC"], [46, 60, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP : id 3959-2508-7623; also pay pay.897@okbank pls", "labels": [[17, 31, "AADHAAR"], [42, 56, "UPI"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP → branch abcd‑0599734 ??", "labels": [[21, 33, "IFSC"]]}
+{"policy": "EU-GDPR", "text": "adresse?... ruf +49 151 757 9682...", "labels": [[16, 32, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye → pay pay.691@okbank / अकाउंट 6690 71206 98267 ??", "labels": [[21, 35, "UPI"], [45, 61, "BANK"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 mail demo+5528@example.test 👍", "labels": [[19, 41, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → a/c 11338282823469 aur mail hi910 @ example.org ??", "labels": [[15, 29, "BANK"], [39, 58, "EMAIL"]]}
+{"policy": "EU-GDPR", "text": "pls confirme 🙏 tax FRAB529922163; also ip 192.0.2.175 ??", "labels": [[19, 32, "VAT"], [42, 53, "IP"]]}
+{"policy": "US-HIPAA", "text": "verify details 🙏 record mrn: 8199088; also email hi309 @ example.org pls", "labels": [[24, 36, "MRN"], [49, 68, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "patient msg... social 916342119, call (202) 555-0130 👍", "labels": [[22, 31, "SSN"], [38, 52, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "patient msg... phone +1 202 555 0133", "labels": [[21, 36, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 price ₹99.90 (ticket 24)", "labels": []}
+{"policy": "US-HIPAA", "text": "callback?... invoice 123-45-123 (ticket 4)", "labels": []}
+{"policy": "EU-GDPR", "text": "adresse? 🙏 mail hi374 @ example.org, tel +33 6 57–40–75–01 👍", "labels": [[16, 35, "EMAIL"], [41, 58, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "pls confirme... iban NL67DEMO2487415240 👍", "labels": [[21, 39, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : aadhar 374432423979, pay p71 @ ybl pls", "labels": [[22, 34, "AADHAAR"], [40, 49, "UPI"]]}
+{"policy": "IN-DPDP", "text": "pls confirm... price ₹99.90 (ticket 114)", "labels": []}
+{"policy": "EU-GDPR", "text": "verifica esto... host 203.0.113.20, iban NL28 DEMO 3381 1269 81!", "labels": [[22, 34, "IP"], [41, 63, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → aadhar 8747-0906-3075 aur upi demo83@upi", "labels": [[18, 32, "AADHAAR"], [41, 51, "UPI"]]}
+{"policy": "EU-GDPR", "text": "bitte prüfen : tel +33 6 08–19–21–47, tax FRAB902106151 ??", "labels": [[19, 36, "PHONE"], [42, 55, "VAT"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : SKU ABCD1234Z (ticket 94)", "labels": []}
+{"policy": "US-HIPAA", "text": "verify details → case MRN-23 (ticket 14)", "labels": []}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 mob +91 88299‑34254 ??", "labels": [[18, 33, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "pls confirm : branch abcd 0812214 aur adharr 8388–0873–8930", "labels": [[21, 33, "IFSC"], [45, 59, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 aadhar 3304–7483–0257!", "labels": [[21, 35, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "pls confirm : SKU ABCD1234Z (ticket 4)", "labels": []}
+{"policy": "IN-DPDP", "text": "otp nhi aaya : mail hi453 @ example.org aur pan ABCPD-1932-K ??", "labels": [[20, 39, "EMAIL"], [48, 60, "PAN"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 upi demo71@upi aur acct 6329–60972–02819", "labels": [[19, 29, "UPI"], [39, 55, "BANK"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? → pan xyzpt‑7910‑b!", "labels": [[18, 30, "PAN"]]}
+{"policy": "US-HIPAA", "text": "clinic intake... call +1 202 555 0122 👍", "labels": [[22, 37, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "facture rejetée... vat FRAB309303806; also host 203.0.113.20", "labels": [[23, 36, "VAT"], [48, 60, "IP"]]}
+{"policy": "EU-GDPR", "text": "pls confirme → host 300.1.2.3 (ticket 9)", "labels": []}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... ref ABCDE123Z (ticket 269)", "labels": []}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → batch 0000-0000-0000 (ticket 139)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye → aadhar 8641 3038 0470 👍", "labels": [[24, 38, "AADHAAR"]]}
+{"policy": "US-HIPAA", "text": "chart update : dob 11/18/1985", "labels": [[19, 29, "DOB"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... pann ABCPD‑6484‑K aur mob +91–94586–72844 pls", "labels": [[21, 33, "PAN"], [42, 57, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... ifsc abcd–0452163 / adharr 3074 9325 0986!", "labels": [[23, 35, "IFSC"], [45, 59, "AADHAAR"]]}
+{"policy": "US-HIPAA", "text": "chart update 🙏 phone (202) 555-0144, dob 11/10/1981!", "labels": [[21, 35, "PHONE"], [41, 51, "DOB"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... mail demo+6951@example.test!", "labels": [[23, 45, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "chart update 🙏 born 04.12.2009 / record mrn: 4281861 👍", "labels": [[20, 30, "DOB"], [40, 52, "MRN"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya → batch 0000-0000-0000 (ticket 79)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo : mail hi884 @ example.org, pan ABCPD‑7939‑K ??", "labels": [[16, 35, "EMAIL"], [41, 53, "PAN"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? → order 543212346789 (ticket 254)", "labels": []}
+{"policy": "EU-GDPR", "text": "adresse? → example@localhost (ticket 49)", "labels": []}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 mail hi984 @ example.org; also pan xyzpt‑5125‑b pls", "labels": [[19, 38, "EMAIL"], [49, 61, "PAN"]]}
+{"policy": "IN-DPDP", "text": "pls confirm → a/c 04605492735550 pls", "labels": [[18, 32, "BANK"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... pann ABCPD‑2712‑K; also call +91 93950 89140 pls", "labels": [[23, 35, "PAN"], [47, 62, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "verifica esto : host 203.0.113.29; also iban NL02-DEMO-1404-2877-70!", "labels": [[21, 33, "IP"], [45, 67, "IBAN"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : call +919576775522...", "labels": [[22, 35, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye... pan ABCPD 7789 K ??", "labels": [[22, 34, "PAN"]]}
+{"policy": "IN-DPDP", "text": "pls confirm 🙏 खाता 5557–47029–59046 aur mail hi446 @ example.org ??", "labels": [[19, 35, "BANK"], [45, 64, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा... mail demo+1418@example.test...", "labels": [[18, 40, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? : खाता 5472 46287 44094 aur mail hi806 @ example.org...", "labels": [[19, 35, "BANK"], [45, 64, "EMAIL"]]}
+{"policy": "US-HIPAA", "text": "chart update → social 993495064 👍", "labels": [[22, 31, "SSN"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा : batch 0000-0000-0000 (ticket 109)", "labels": []}
+{"policy": "IN-DPDP", "text": "yeh thik h? : pan xyzpt0165b, call +91‑93406‑05777 👍", "labels": [[18, 28, "PAN"], [35, 50, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → SKU ABCD1234Z (ticket 244)", "labels": []}
+{"policy": "US-HIPAA", "text": "clinic intake → email hi026 @ example.org...", "labels": [[22, 41, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 ifsc SBIN-0398944!", "labels": [[21, 33, "IFSC"]]}
+{"policy": "EU-GDPR", "text": "verifica esto : tel +34 6 19-85-60-81 / tax IT04802066352 pls", "labels": [[20, 37, "PHONE"], [44, 57, "VAT"]]}
+{"policy": "EU-GDPR", "text": "bitte prüfen : host 300.1.2.3 (ticket 59)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye → batch 0000-0000-0000 (ticket 199)", "labels": []}
+{"policy": "IN-DPDP", "text": "मेरा डेटा 🙏 pann xyzpt–7124–b aur call +91-95543-94100 ??", "labels": [[17, 29, "PAN"], [39, 54, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "clinic intake 🙏 phone +1 202 555 0104; also dob 1999-04-14 👍", "labels": [[22, 37, "PHONE"], [48, 58, "DOB"]]}
+{"policy": "EU-GDPR", "text": "invoice typo → mail demo+9291@example.test / tel +33 6 59–90–60–14...", "labels": [[20, 42, "EMAIL"], [49, 66, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "invoice typo... build 1.2.3.4 (ticket 4)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo → SKU ABCD1234Z (ticket 184)", "labels": []}
+{"policy": "EU-GDPR", "text": "invoice typo → tax FRAB238908434 / host 192.0.2.107 👍", "labels": [[19, 32, "VAT"], [40, 51, "IP"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 upi pay.626@okbank / account 5555–06849–30314", "labels": [[18, 32, "UPI"], [43, 59, "BANK"]]}
+{"policy": "IN-DPDP", "text": "yeh thik h? → branch abcd 0623113 aur id 802783579583 ??", "labels": [[21, 33, "IFSC"], [41, 53, "AADHAAR"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP... pan ABCPD‑2543‑K ??", "labels": [[19, 31, "PAN"]]}
+{"policy": "IN-DPDP", "text": "pls confirm... pann ABCPD 2095 K, call +91-97810-83190...", "labels": [[20, 32, "PAN"], [39, 54, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "plz chekc → room 1999 (ticket 24)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo... SKU ABCD1234Z (ticket 274)", "labels": []}
+{"policy": "EU-GDPR", "text": "invoice typo 🙏 iban DE78-8008-7868-1244-7946-21; also mail hi294 @ example.org...", "labels": [[20, 47, "IBAN"], [59, 78, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 mail hi848 @ example.org aur pan xyzpt-8705-b", "labels": [[19, 38, "EMAIL"], [47, 59, "PAN"]]}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 mob +91 8111821577 aur branch abcd‑0579688...", "labels": [[20, 34, "PHONE"], [46, 58, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya... mob +919991199183, branch abcd–0066259", "labels": [[20, 33, "PHONE"], [42, 54, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → call +91-91774-73591 / branch SBIN 0552524 ??", "labels": [[16, 31, "PHONE"], [41, 53, "IFSC"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP... batch 0000-0000-0000 (ticket 259)", "labels": []}
+{"policy": "IN-DPDP", "text": "refund chahiye → pann xyzpt–1646–b; also mob +91 88103–73490 pls", "labels": [[22, 34, "PAN"], [45, 60, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "kyc krdo → a/c 87094161093140!", "labels": [[15, 29, "BANK"]]}
+{"policy": "IN-DPDP", "text": "refund chahiye : branch SBIN–0118019, id 8134 0599 5350!", "labels": [[24, 36, "IFSC"], [41, 55, "AADHAAR"]]}
+{"policy": "EU-GDPR", "text": "verifica esto... tax DE719 730 119 👍", "labels": [[21, 34, "VAT"]]}
+{"policy": "IN-DPDP", "text": "otp nhi aaya 🙏 acct 8531-57086-49058 / mail hi132 @ example.org ??", "labels": [[20, 36, "BANK"], [44, 63, "EMAIL"]]}
+{"policy": "IN-DPDP", "text": "pls confirm → version 1234-5678-900 (ticket 279)", "labels": []}
+{"policy": "IN-DPDP", "text": "kyc krdo... ref ABCDE123Z (ticket 299)", "labels": []}
+{"policy": "IN-DPDP", "text": "yeh thik h? 🙏 mail hi449 @ example.org aur pann xyzpt 7278 b ??", "labels": [[19, 38, "EMAIL"], [48, 60, "PAN"]]}
+{"policy": "IN-DPDP", "text": "मेरा डेटा → pan xyzpt0034b aur mob +91 86443-83525!", "labels": [[16, 26, "PAN"], [35, 50, "PHONE"]]}
+{"policy": "EU-GDPR", "text": "invoice typo... mail hi640 @ example.org, tel +49 151 8476363 ??", "labels": [[21, 40, "EMAIL"], [46, 61, "PHONE"]]}
+{"policy": "US-HIPAA", "text": "verify details → invoice 123-45-123 (ticket 29)", "labels": []}
+{"policy": "US-HIPAA", "text": "plz chekc 🙏 phone 202.555.0173 aur dob 04.17.2000!", "labels": [[18, 30, "PHONE"], [39, 49, "DOB"]]}
+{"policy": "US-HIPAA", "text": "clinic intake → release 2024-06-01 (ticket 9)", "labels": []}
+{"policy": "IN-DPDP", "text": "bhai plz chek 🙏 acct 63759628719907 👍", "labels": [[21, 35, "BANK"]]}
+{"policy": "IN-DPDP", "text": "pls confirm... pann ABCPD‑6888‑K; also call +91 8556094732...", "labels": [[20, 32, "PAN"], [44, 58, "PHONE"]]}
+{"policy": "IN-DPDP", "text": "verify ASAP 🙏 mail demo+5838@example.test, pann ABCPD 7055 K!", "labels": [[19, 41, "EMAIL"], [48, 60, "PAN"]]}
+{"policy": "US-HIPAA", "text": "verify details 🙏 ext 555-0100 (ticket 44)", "labels": []}

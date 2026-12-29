@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "app/main.py",
+      "use": "@vercel/python",
+      "config": {"includeFiles": "app/**", "excludeFiles": "{tests,eval,outputs,work,.venv}/**"}
+    }
+  ],
+  "routes": [{"src": "/(.*)", "dest": "app/main.py"}]
+}

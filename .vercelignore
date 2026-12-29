@@ -1,0 +1,16 @@
+.venv/
+.github/
+*.zip
+work/
+outputs/
+tests/
+eval/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+requirements-eval.txt
+requirements-redis.txt
+.env*
+.venv-*/
+*.db*
+*.sqlite*
